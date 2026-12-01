@@ -1,111 +1,125 @@
 {
-  "fetchedAt": "2026-12-01T07:30:00+08:00",
-  "total": 15,
+  "fetchedAt": "2026-12-02T07:35:00+08:00",
+  "total": 17,
   "items": [
     {
       "source": "CNBC",
-      "time": "2026-11-30",
-      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-      "content": "伊朗革命衛隊稱第三艘油輪在霍爾木茲海峽觸雷，指控船隻經「虛假南向航道」秘密通行。美中央司令部稱攔截到伊朗無人艇佈雷。自衝突爆發以來該區已錄136起海事安全事件，海峽商業航運量仍比戰前低約65%。",
-      "uri": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+      "time": "2026-12-01",
+      "title": "AI交易重燃 納指領漲 標普500重返7400點",
+      "content": "12月首個交易日美股收高：標普500漲0.81%至7,404.20，納指漲1.31%至24,800.05，道指漲111.60點或0.22%至50,935.33。AI與晶片股全面反彈，AMD漲8%、博通漲5%、美光漲6%、Palantir漲7%。英偉達漲近3%，因有報道稱特朗普提出美國政府入股英偉達的想法；黃仁勳本週出席國會聽證，週四將在參議院銀行委員會公開作證。",
+      "uri": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
     },
     {
       "source": "CNBC",
-      "time": "2026-11-30",
-      "title": "US crude posts biggest monthly loss since March 2020",
-      "content": "油價週一回升但11月仍錄得自2020年3月以來最大單月跌幅。OPEC+會議後僅稱「繼續磋商、評估市場發展」，未調整產量，稱伊朗與烏克蘭戰爭令前景不明。中東出口持續恢復加上明年供應過剩預期，壓過地緣風險溢價。",
-      "uri": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+      "time": "2026-12-01",
+      "title": "10年期美債收益率重返5%以上 單日跳升13個基點",
+      "content": "10年期美債收益率回升至5.06%，日內上行逾13個基點。在PCE通脹仍接近目標兩倍、市場押注聯儲12月加息的背景下，長端利率重新站上5%關口，對高估值成長股與地產板塊構成壓力。",
+      "uri": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
     },
     {
-      "source": "Adalytica",
-      "time": "2026-11-30",
-      "title": "Asia chip stocks fall as AI trade sells off",
-      "content": "亞洲芯片股急挫：東京電子跌13.5%、Advantest跌14.5%、三星電子跌9.1%、SK海力士跌9.9%，台積電與鴻海各跌逾9%。市場對AI資本開支回報的質疑在Anthropic上市後波動加劇下升溫。",
-      "uri": "https://adalytica.com/news/asia-chip-stocks-ai-selloff-a380dd51"
-    },
-    {
-      "source": "BigGo Finance",
-      "time": "2026-11-30",
-      "title": "Nvidia trades at 9x forward earnings as AI chip sell-off widens gap with TSMC",
-      "content": "英偉達現時約9倍預測市盈率，台積電約16倍，估值差距因AI芯片拋售而擴大。市場對GPU需求可持續性與客戶自研芯片的擔憂主導定價。",
-      "uri": "https://finance.biggo.com/news/3c70c104-39ea-4218-954b-eff3070007c7"
-    },
-    {
-      "source": "Longbridge",
-      "time": "2026-11-30",
-      "title": "港股連升三日 恒指一度漲逾250點",
-      "content": "亞太股市普遍造好帶動港股，恒指高開113點並重上10天線，盤中一度升逾250點，惟全月仍累跌391點。芯片股延續反彈。",
-      "uri": "https://longbridge.com/en/news/307202451"
-    },
-    {
-      "source": "China Compass",
-      "time": "2026-11-30",
-      "title": "恒指季度檢討12月4日收市後實施 12月7日生效",
-      "content": "恒生指數公司季度檢討將於12月4日收市後實施、12月7日生效，為12月被動資金流提供獨立催化。恒生科技指數檢討則於12月11日收市後實施、12月14日生效。",
-      "uri": "https://chinacompass.substack.com/p/chips-extend-rebound-as-hong-kong"
-    },
-    {
-      "source": "TipRanks",
-      "time": "2026-11-30",
-      "title": "本周重點業績：12月1-3日",
-      "content": "网络安全股Okta與SentinelOne放榜，市場關注AI驅動的網絡威脅；零售股Macy's、Kroger、Dollar General、Five Below、Ulta Beauty亦將公布。Marvell周二收市後公布，市場預期EPS 1.10美元（+44.7%）、收入31.5億美元（+52%）。",
-      "uri": "https://www.tipranks.com/news/this-weeks-major-earnings-releases-december-1-3-2026"
-    },
-    {
-      "source": "CNBC",
-      "time": "2026-11-29",
-      "title": "Stock market next week outlook: Nov 30 - Dec 4",
-      "content": "市場關注AI監管升溫風險，尤其明年1月民主黨掌控國會兩院後。Raymond James點名三項法案可能推進，包括兩黨的MATCH Act，旨在限制中國取得先進半導體。",
-      "uri": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html"
+      "source": "TheStreet",
+      "time": "2026-12-01",
+      "title": "市場押注聯儲12月加息概率95% 1月底或再加25基點",
+      "content": "利率市場已反映兩次加息預期：12月加息概率約95%，明年1月底再加25個基點的概率約68%。聯儲立場偏鷹，成為AI板塊反彈之外最大的不確定性來源。",
+      "uri": "https://pro.thestreet.com/market-commentary/asian-markets-rally-as-chip-stocks-ai-plays-find-bottom"
     },
     {
       "source": "CNBC",
       "time": "2026-11-25",
-      "title": "PCE通脹10月升至3.8% 接近聯儲目標兩倍",
-      "content": "聯儲偏好的PCE物價指數10月按年升3.8%，符合道瓊斯共識，接近2%目標的兩倍；核心PCE按月預期升0.3%。市場對12月政策路徑的定價因此更為審慎。",
+      "title": "美國10月PCE通脹3.8% 仍近聯儲目標兩倍",
+      "content": "10月PCE物價指數按年升3.8%，符合道瓊斯共識預期，但仍是聯儲2%目標的近兩倍。核心PCE同樣高企，通脹黏性使聯儲難以轉向寬鬆。下一次PCE數據將於12月23日公佈。",
       "uri": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
     },
     {
-      "source": "SCMP",
-      "time": "2026-11-26",
-      "title": "中國AI交易轉趨審慎 半導體板塊跌7.9%",
-      "content": "華爾街波動與Anthropic上市後表現反覆，令中國AI交易轉趨審慎。上證綜指與創業板分別下跌，半導體為跌幅最大板塊之一，單日跌7.9%。",
-      "uri": "https://www.scmp.com/business/china-business/article/3375856/chinese-ai-trade-turns-cautious-after-wall-street-volatility-anthropics-rocky-debut"
+      "source": "ABC News",
+      "time": "2026-12-01",
+      "title": "霍爾木茲海峽襲擊創開戰以來新高 和談仍停滯",
+      "content": "霍爾木茲海峽船隻襲擊事件升至伊朗戰爭爆發以來最高水平：10月錄得逾35起事件（UKMTO數據），11月至少22起。伊朗被指布設水雷，多艘油輪起火爆炸；美軍打擊其認定為布雷的船隻。6月達成的諒解備忘錄因航行自由分歧從未落實，油氣運輸量仍較戰前低約65%。",
+      "uri": "https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886"
+    },
+    {
+      "source": "Longbridge",
+      "time": "2026-12-01",
+      "title": "恒指收跌0.44% 報22,800點 恒生科技跌2.31%",
+      "content": "12月1日港股收市：恒生指數跌0.44%或101.54點，報22,800.89點，全日成交2,041億港元；國企指數跌0.42%報7,676.59點；恒生科技指數跌2.31%。內房股盤中急升，AKESO漲超30%。新股認購氣氛審慎壓制風險偏好。",
+      "uri": "https://longbridge.com/en/news/307318370"
+    },
+    {
+      "source": "24/7 Wall St.",
+      "time": "2026-12-01",
+      "title": "港股12月開局偏弱 恒指低開0.78%全日未能收復",
+      "content": "恒指12月首個交易日低開0.78%，跌幅大於內地A股（上證低開0.46%），全日弱勢未改。市場關注本週多隻新股上市對資金面的分流效應。",
+      "uri": "https://247wallst.com/cards/hong-kong-never-clawed-back-its-weak-open-closing-december-hsi-market-bell-01m8ra267yq0vjx37h681wtm5w"
+    },
+    {
+      "source": "TheStreet",
+      "time": "2026-12-01",
+      "title": "亞洲晶片股與AI板塊似已築底 此前累跌三分之一",
+      "content": "費城半導體指數自10月6日高位至11月26日低點累跌34.3%，FactSet亞洲半導體指數10月5日至11月25日累跌33.0%。本週亞洲市場明顯反彈，資金重回科技與AI板塊，市場判斷晶片股已找到階段性底部。11月跑贏者反而是「反AI」的印度市場。",
+      "uri": "https://pro.thestreet.com/market-commentary/asian-markets-rally-as-chip-stocks-ai-plays-find-bottom"
+    },
+    {
+      "source": "Finexus",
+      "time": "2026-12-01",
+      "title": "中芯國際Q3 AI加速器出貨按年增22% 國產替代加速",
+      "content": "中芯國際2026年三季度AI加速器出貨量按年增長22%，反映百度、阿里等內地廠商在美國出口管制不確定性下加速轉向本土供應鏈。這是國產算力鏈最直接的需求驗證。",
+      "uri": "https://api.finexus.net/api/news/events/f83e9808-faee-4ddc-973e-f9bed645b9ae/html"
+    },
+    {
+      "source": "Investing.com",
+      "time": "2026-12-02",
+      "title": "本週財報焦點：Salesforce、Snowflake、Okta、SentinelOne",
+      "content": "12月2日（週三）Salesforce、Snowflake、Donaldson等公佈業績；本週還有Okta、SentinelOne（AI網絡安全主題），以及Macy's、Kroger、Dollar General、Five Below、Ulta Beauty等零售股，為美國消費與企業IT支出提供最新讀數。",
+      "uri": "https://ng.investing.com/news/stock-market-news/salesforce-snowflake-donaldson-and-more-set-to-report-earnings-wednesday-93CH-2836624"
+    },
+    {
+      "source": "TLDR Daily",
+      "time": "2026-12-01",
+      "title": "亞洲股市因晶片需求反彈 中國市場受貿易摩擦拖累落後",
+      "content": "韓國、台灣晶片股領漲亞洲，韓國出口創紀錄；中國股市受貿易緊張與製造業活動疲弱拖累明顯落後。資金正擴大市場穩定基金以緩解波動，但市場對AI投資可持續性及晶片轉運中國的疑慮仍未消除。",
+      "uri": "https://tldrdailynews.com/news/business/business/asian-stocks-rally-on-chip-demand-as-china-lags-amid-trade-tensions-damjjnz6qg"
+    },
+    {
+      "source": "Global Banking & Finance Review",
+      "time": "2026-12-01",
+      "title": "機構視地緣政治為2027年最大市場變數 37%警告衝擊與碎片化",
+      "content": "機構投資者普遍認為地緣政治風險被低估，37%警告2027年將出現衝擊市場的斷裂性事件。疊加AI資本開支可持續性疑問，構成年末配置的兩大尾部風險。",
+      "uri": "https://www.globalbankingandfinance.com/investors-see-geopolitics-moving-markets-2027/"
     },
     {
       "source": "財聯社",
       "time": "2026-12-01",
-      "title": "隔夜全球要聞：機構重拾美股信心 大摩稱調整已結束",
-      "content": "高盛報告顯示對沖基金一個月來首次淨買入美股；摩根士丹利稱美股調整或已結束，重新看好半導體及週期股，並預計明年全球晶圓製造設備市場增長38%；拉加德表示通脹風險上行、增長風險下行，審慎政策方針仍恰當；英偉達將在以色列部署超過20萬顆GPU；TrendForce預計第四季部分消費級MLCC芯片價格上漲25%至30%。",
-      "uri": "https://www.cls.cn/detail/2548870"
+      "title": "國際油價急升 WTI漲5.14%報86.64美元 布倫特報94.77美元",
+      "content": "12月1日國際油價大幅走高：WTI原油期貨漲5.14%至86.637美元/桶，布倫特原油期貨漲4.79%至94.770美元/桶。霍爾木茲海峽襲擊事件升至開戰以來新高，加上特朗普重申不再尋求與伊朗達成協議，供應風險溢價重新定價。",
+      "uri": "https://www.cls.cn/detail/2550075"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-02",
+      "title": "特朗普重申不再尋求與伊朗達成協議",
+      "content": "隔夜全球要聞：特朗普重申不再尋求與伊朗達成協議。此前6月達成的諒解備忘錄因航行自由分歧從未落實，海峽襲擊持續。此表態意味外交路徑基本關閉，中東風險溢價將較長時間維持。",
+      "uri": "https://www.cls.cn/detail/2550168"
     },
     {
       "source": "財聯社",
       "time": "2026-12-01",
-      "title": "美股三大指數集體收漲 納指11月累跌3.77% 英偉達單月瀉逾25%",
-      "content": "納指漲1.45%、11月累跌3.77%；標普500漲0.64%、11月累跌3.11%；道指漲0.09%、11月累跌1.83%。納指與標普月線兩連跌。英偉達漲逾1%但11月累跌超25%，創2022年4月以來最大單月跌幅；蘋果跌逾1%、11月累漲逾2%，月線五連漲。",
-      "uri": "https://www.cls.cn/detail/2548861"
+      "title": "英偉達及夥伴擬在美生產最高5,000億美元AI基礎設施 傳白宮考慮入股",
+      "content": "英偉達表示將與台積電、富士康、緯創、康寧、Lumentum、Coherent、Amkor等夥伴在美國生產價值最高5,000億美元的AI基礎設施，涵蓋半導體製造、先進封裝、伺服器組裝及數據中心。另有報道稱特朗普正認真考慮讓美國政府入股英偉達。",
+      "uri": "https://www.cls.cn/detail/2549752"
     },
     {
       "source": "財聯社",
-      "time": "2026-11-30",
-      "title": "美股存儲芯片股集體大漲 閃迪漲超10% 費半升3.06%",
-      "content": "閃迪漲10.34%、西部數據漲8.39%、希捷漲8.35%、SK海力士漲7.67%、美光漲6.54%，費城半導體指數上漲3.06%。資金明顯由GPU轉向存儲與硬件。",
-      "uri": "https://www.cls.cn/detail/2548774"
+      "time": "2026-12-01",
+      "title": "兩融餘額重回2.2萬億 單日增量為「9·24」以來第二高",
+      "content": "融資保證金比例下調首日，全市場兩融餘額重回2.2萬億元，單日增量為2024年「9·24」行情以來第二高。硬件設備、半導體合計獲融資淨買入逾252億元。券商反映存量客戶交易放量，但加槓桿仍偏謹慎。",
+      "uri": "https://www.cls.cn/detail/2549335"
     },
     {
       "source": "財聯社",
-      "time": "2026-11-30",
-      "title": "商務部、海關總署對部分腿式機器人相關物項實施出口管制",
-      "content": "公告2026年第63號，對部分腿式機器人相關物項實施出口管制，自2026年12月29日起正式實施，出口需向商務主管部門申請許可。人形機器人產業鏈與相關零部件出口企業受直接影響。",
-      "uri": "https://www.cls.cn/detail/2548599"
-    },
-    {
-      "source": "財聯社",
-      "time": "2026-11-30",
-      "title": "伊朗貨幣歷史性貶值 1美元兌300萬里亞爾",
-      "content": "美伊衝突後伊朗里亞爾持續惡化，匯率已跌至1美元兌300萬里亞爾。貨幣崩壞加大內部社會壓力，亦影響其對外談判籌碼。",
-      "uri": "https://www.cls.cn/detail/2548064"
+      "time": "2026-12-02",
+      "title": "OpenAI預今年現金消耗飆至450億美元 遠高年初預計250億",
+      "content": "據報道，OpenAI預計今年現金消耗將飆升至450億美元，遠高於年初預計的250億美元。AI資本開支的回報周期與融資需求再度成為市場質疑焦點，與英偉達5,000億美元本土AI基建計劃形成對照。",
+      "uri": "https://www.cls.cn/detail/2550143"
     }
   ]
 }
