@@ -1,125 +1,111 @@
 {
-  "fetchedAt": "2026-12-02T07:35:00+08:00",
-  "total": 17,
+  "fetchedAt": "2026-12-03T07:32:00+08:00",
+  "total": 15,
   "items": [
     {
-      "source": "CNBC",
-      "time": "2026-12-01",
-      "title": "AI交易重燃 納指領漲 標普500重返7400點",
-      "content": "12月首個交易日美股收高：標普500漲0.81%至7,404.20，納指漲1.31%至24,800.05，道指漲111.60點或0.22%至50,935.33。AI與晶片股全面反彈，AMD漲8%、博通漲5%、美光漲6%、Palantir漲7%。英偉達漲近3%，因有報道稱特朗普提出美國政府入股英偉達的想法；黃仁勳本週出席國會聽證，週四將在參議院銀行委員會公開作證。",
-      "uri": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+      "source": "財聯社",
+      "time": "2026-12-03",
+      "title": "美股收盤：道指日線七連漲 標普微跌 納指跌0.45%",
+      "content": "美股三大指數收盤漲跌不一：道指漲0.63%，標普500指數跌0.04%，納指跌0.45%，道指日線七連漲。Anthropic漲近1%，連漲五天並再創收盤新高。板塊明顯輪動，資金由晶片與AI基建流向醫療、公用及必需消費等防禦板塊。",
+      "uri": "https://www.cls.cn/detail/2551318"
     },
     {
-      "source": "CNBC",
-      "time": "2026-12-01",
-      "title": "10年期美債收益率重返5%以上 單日跳升13個基點",
-      "content": "10年期美債收益率回升至5.06%，日內上行逾13個基點。在PCE通脹仍接近目標兩倍、市場押注聯儲12月加息的背景下，長端利率重新站上5%關口，對高估值成長股與地產板塊構成壓力。",
-      "uri": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
-    },
-    {
-      "source": "TheStreet",
-      "time": "2026-12-01",
-      "title": "市場押注聯儲12月加息概率95% 1月底或再加25基點",
-      "content": "利率市場已反映兩次加息預期：12月加息概率約95%，明年1月底再加25個基點的概率約68%。聯儲立場偏鷹，成為AI板塊反彈之外最大的不確定性來源。",
-      "uri": "https://pro.thestreet.com/market-commentary/asian-markets-rally-as-chip-stocks-ai-plays-find-bottom"
-    },
-    {
-      "source": "CNBC",
-      "time": "2026-11-25",
-      "title": "美國10月PCE通脹3.8% 仍近聯儲目標兩倍",
-      "content": "10月PCE物價指數按年升3.8%，符合道瓊斯共識預期，但仍是聯儲2%目標的近兩倍。核心PCE同樣高企，通脹黏性使聯儲難以轉向寬鬆。下一次PCE數據將於12月23日公佈。",
-      "uri": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
-    },
-    {
-      "source": "ABC News",
-      "time": "2026-12-01",
-      "title": "霍爾木茲海峽襲擊創開戰以來新高 和談仍停滯",
-      "content": "霍爾木茲海峽船隻襲擊事件升至伊朗戰爭爆發以來最高水平：10月錄得逾35起事件（UKMTO數據），11月至少22起。伊朗被指布設水雷，多艘油輪起火爆炸；美軍打擊其認定為布雷的船隻。6月達成的諒解備忘錄因航行自由分歧從未落實，油氣運輸量仍較戰前低約65%。",
-      "uri": "https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886"
-    },
-    {
-      "source": "Longbridge",
-      "time": "2026-12-01",
-      "title": "恒指收跌0.44% 報22,800點 恒生科技跌2.31%",
-      "content": "12月1日港股收市：恒生指數跌0.44%或101.54點，報22,800.89點，全日成交2,041億港元；國企指數跌0.42%報7,676.59點；恒生科技指數跌2.31%。內房股盤中急升，AKESO漲超30%。新股認購氣氛審慎壓制風險偏好。",
-      "uri": "https://longbridge.com/en/news/307318370"
-    },
-    {
-      "source": "24/7 Wall St.",
-      "time": "2026-12-01",
-      "title": "港股12月開局偏弱 恒指低開0.78%全日未能收復",
-      "content": "恒指12月首個交易日低開0.78%，跌幅大於內地A股（上證低開0.46%），全日弱勢未改。市場關注本週多隻新股上市對資金面的分流效應。",
-      "uri": "https://247wallst.com/cards/hong-kong-never-clawed-back-its-weak-open-closing-december-hsi-market-bell-01m8ra267yq0vjx37h681wtm5w"
-    },
-    {
-      "source": "TheStreet",
-      "time": "2026-12-01",
-      "title": "亞洲晶片股與AI板塊似已築底 此前累跌三分之一",
-      "content": "費城半導體指數自10月6日高位至11月26日低點累跌34.3%，FactSet亞洲半導體指數10月5日至11月25日累跌33.0%。本週亞洲市場明顯反彈，資金重回科技與AI板塊，市場判斷晶片股已找到階段性底部。11月跑贏者反而是「反AI」的印度市場。",
-      "uri": "https://pro.thestreet.com/market-commentary/asian-markets-rally-as-chip-stocks-ai-plays-find-bottom"
-    },
-    {
-      "source": "Finexus",
-      "time": "2026-12-01",
-      "title": "中芯國際Q3 AI加速器出貨按年增22% 國產替代加速",
-      "content": "中芯國際2026年三季度AI加速器出貨量按年增長22%，反映百度、阿里等內地廠商在美國出口管制不確定性下加速轉向本土供應鏈。這是國產算力鏈最直接的需求驗證。",
-      "uri": "https://api.finexus.net/api/news/events/f83e9808-faee-4ddc-973e-f9bed645b9ae/html"
-    },
-    {
-      "source": "Investing.com",
+      "source": "The Library Media",
       "time": "2026-12-02",
-      "title": "本週財報焦點：Salesforce、Snowflake、Okta、SentinelOne",
-      "content": "12月2日（週三）Salesforce、Snowflake、Donaldson等公佈業績；本週還有Okta、SentinelOne（AI網絡安全主題），以及Macy's、Kroger、Dollar General、Five Below、Ulta Beauty等零售股，為美國消費與企業IT支出提供最新讀數。",
-      "uri": "https://ng.investing.com/news/stock-market-news/salesforce-snowflake-donaldson-and-more-set-to-report-earnings-wednesday-93CH-2836624"
+      "title": "道指收報51,257.32點 費城半導體指數單日跌2.59%",
+      "content": "12月2日美股收盤：道指51,257.32點漲321.99點（+0.63%），標普500報7,401.26點跌0.04%，納指報24,689.01點跌0.45%，羅素2000漲0.55%。費城半導體指數跌2.59%，醫療保健漲1.65%、公用漲1.39%、必需消費漲1.27%，科技跌0.89%。英偉達跌3.16%至151.72美元，Alphabet跌2.78%。Salesforce盤後跌約10%。",
+      "uri": "https://thelibraryestate.com/united-states-markets-closing-report-dow-rises-a-seventh-day-as-nvidia-drag-pulls-nasdaq-lower-dec-2-2026/"
     },
     {
-      "source": "TLDR Daily",
-      "time": "2026-12-01",
-      "title": "亞洲股市因晶片需求反彈 中國市場受貿易摩擦拖累落後",
-      "content": "韓國、台灣晶片股領漲亞洲，韓國出口創紀錄；中國股市受貿易緊張與製造業活動疲弱拖累明顯落後。資金正擴大市場穩定基金以緩解波動，但市場對AI投資可持續性及晶片轉運中國的疑慮仍未消除。",
-      "uri": "https://tldrdailynews.com/news/business/business/asian-stocks-rally-on-chip-demand-as-china-lags-amid-trade-tensions-damjjnz6qg"
-    },
-    {
-      "source": "Global Banking & Finance Review",
-      "time": "2026-12-01",
-      "title": "機構視地緣政治為2027年最大市場變數 37%警告衝擊與碎片化",
-      "content": "機構投資者普遍認為地緣政治風險被低估，37%警告2027年將出現衝擊市場的斷裂性事件。疊加AI資本開支可持續性疑問，構成年末配置的兩大尾部風險。",
-      "uri": "https://www.globalbankingandfinance.com/investors-see-geopolitics-moving-markets-2027/"
+      "source": "The Guardian",
+      "time": "2026-12-02",
+      "title": "黃仁勳承認英偉達芯片被轉運至中國 推翻此前否認",
+      "content": "英偉達CEO黃仁勳在眾議院閉門聽證中承認部分芯片已被轉運至中國，逆轉公司此前的否認立場，消息震動AI行業並引發全球股市波動。黃仁勳將於週四（12月3日）在參議院銀行委員會公開作證，晶片出口管制與轉運調查成為本周最大政策風險點。",
+      "uri": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls"
     },
     {
       "source": "財聯社",
-      "time": "2026-12-01",
-      "title": "國際油價急升 WTI漲5.14%報86.64美元 布倫特報94.77美元",
-      "content": "12月1日國際油價大幅走高：WTI原油期貨漲5.14%至86.637美元/桶，布倫特原油期貨漲4.79%至94.770美元/桶。霍爾木茲海峽襲擊事件升至開戰以來新高，加上特朗普重申不再尋求與伊朗達成協議，供應風險溢價重新定價。",
-      "uri": "https://www.cls.cn/detail/2550075"
+      "time": "2026-12-03",
+      "title": "黃仁勳現身英偉達GTC大會 強調開放AI模型重要性",
+      "content": "黃仁勳12月2日出席英偉達GTC開發者大會，強調AI技術需要加快發展，並再次強調開放AI模型的重要性。同日AMD首席技術官表示記憶體供應緊張可能持續至2030年，預計2030年服務器CPU市場規模達2,200億美元；谷歌宣布投資170億美元在佐治亞州開發新數據中心園區。",
+      "uri": "https://www.cls.cn/detail/2551334"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-03",
+      "title": "Meta接近與Crux AI達成協議 租賃AI芯片涉資數百億美元",
+      "content": "據知情人士，Meta接近與Crux AI達成協議，租賃其AI芯片，涉及約375兆瓦算力容量，交易總值預計達數百億美元。Crux AI由黑石與Alphabet共同支持。Meta同時接近與谷歌雲敲定另一項算力協議。AI算力租賃正取代自建成為 hyperscaler 的主要擴張路徑。",
+      "uri": "https://www.cls.cn/detail/2551301"
     },
     {
       "source": "財聯社",
       "time": "2026-12-02",
-      "title": "特朗普重申不再尋求與伊朗達成協議",
-      "content": "隔夜全球要聞：特朗普重申不再尋求與伊朗達成協議。此前6月達成的諒解備忘錄因航行自由分歧從未落實，海峽襲擊持續。此表態意味外交路徑基本關閉，中東風險溢價將較長時間維持。",
-      "uri": "https://www.cls.cn/detail/2550168"
-    },
-    {
-      "source": "財聯社",
-      "time": "2026-12-01",
-      "title": "英偉達及夥伴擬在美生產最高5,000億美元AI基礎設施 傳白宮考慮入股",
-      "content": "英偉達表示將與台積電、富士康、緯創、康寧、Lumentum、Coherent、Amkor等夥伴在美國生產價值最高5,000億美元的AI基礎設施，涵蓋半導體製造、先進封裝、伺服器組裝及數據中心。另有報道稱特朗普正認真考慮讓美國政府入股英偉達。",
-      "uri": "https://www.cls.cn/detail/2549752"
-    },
-    {
-      "source": "財聯社",
-      "time": "2026-12-01",
-      "title": "兩融餘額重回2.2萬億 單日增量為「9·24」以來第二高",
-      "content": "融資保證金比例下調首日，全市場兩融餘額重回2.2萬億元，單日增量為2024年「9·24」行情以來第二高。硬件設備、半導體合計獲融資淨買入逾252億元。券商反映存量客戶交易放量，但加槓桿仍偏謹慎。",
-      "uri": "https://www.cls.cn/detail/2549335"
+      "title": "美國11月ADP就業僅增7.6萬 不及預期 金銀直線拉升",
+      "content": "美國11月ADP就業人數增加7.6萬人，預估8萬人，前值8.6萬人，就業動能放緩。數據公佈後現貨白銀日內漲幅擴大至4%報44.87美元/盎司，現貨黃金漲1.88%報3,674.29美元/盎司。就業轉弱與通脹3.8%並存，滯脹交易特徵明顯。",
+      "uri": "https://www.cls.cn/detail/2551199"
     },
     {
       "source": "財聯社",
       "time": "2026-12-02",
-      "title": "OpenAI預今年現金消耗飆至450億美元 遠高年初預計250億",
-      "content": "據報道，OpenAI預計今年現金消耗將飆升至450億美元，遠高於年初預計的250億美元。AI資本開支的回報周期與融資需求再度成為市場質疑焦點，與英偉達5,000億美元本土AI基建計劃形成對照。",
-      "uri": "https://www.cls.cn/detail/2550143"
+      "title": "美元指數升至104.794 創2025年3月以來最高",
+      "content": "12月2日美元指數升至104.794，創2025年3月以來最高水平。在聯儲12月加息概率約95%、美債長端收益率重返5%以上的背景下，美元強勢對新興市場貨幣與港股形成雙重壓力。",
+      "uri": "https://www.cls.cn/detail/2550975"
+    },
+    {
+      "source": "New York Times",
+      "time": "2026-12-02",
+      "title": "霍爾木茲海峽戰鬥強度升至夏季以來最高 美軍出現傷亡",
+      "content": "美伊圍繞霍爾木茲海峽的衝突強度升至今年夏季以來最高水平，美軍方面出現人員傷亡。伊朗持續攻擊船只與美方無人機，美軍對其認定布雷船隻實施打擊。海峽商業航運量仍較戰前低約65%，油氣供應風險溢價重新定價。",
+      "uri": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html"
+    },
+    {
+      "source": "The Guardian",
+      "time": "2026-12-02",
+      "title": "伊朗領導層誓言打破美國海上封鎖 國內抗議風險升溫",
+      "content": "伊朗領導層公開誓言打破美國在霍爾木茲海峽的海上封鎖，同時政府正為可能爆發的街頭抗議做準備。伊朗方面表示外交是解決與美以衝突的唯一途徑，但特朗普已拒絕相關方案，外交路徑基本關閉。",
+      "uri": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-03",
+      "title": "基輔遭俄軍襲擊 德國駐烏大使館受損",
+      "content": "烏克蘭基輔市軍事管理局通報，12月2日俄軍對基輔發動襲擊造成人員傷亡，烏方與德方均稱德國駐烏克蘭大使館在襲擊中受損，俄方暫未回應。歐洲地緣風險與中東衝突同時發酵，避險資產需求上升。",
+      "uri": "https://www.cls.cn/detail/2551350"
+    },
+    {
+      "source": "Investing.com 香港",
+      "time": "2026-12-02",
+      "title": "恒指收跌0.6%報22,663點 汽車鋰電大跌 半導體逆市活躍",
+      "content": "12月2日港股收市：恒生指數收報22,663.35點，跌137.54點或0.6%；恒生科技指數收報3,540.35點，跌1.3%（盤中一度跌2.6%）；國企指數跌0.92%報7,605點。汽車股與鋰電股大跌，比亞迪、吉利、蔚來跌幅顯著；半導體產業鏈股全天活躍，醫藥股逆市上升。",
+      "uri": "https://hk.investing.com/news/stock-market-news/article-1786073"
+    },
+    {
+      "source": "Orientink",
+      "time": "2026-12-02",
+      "title": "A股12月2日：上證漲0.40% 科創50漲1.90% 成交1.82萬億",
+      "content": "12月2日A股在國家隊托底信號與AI算力需求帶動下輪動上行：上證指數漲0.40%，科創50漲1.90%，全市場成交1.82萬億元。硬件設備與半導體為資金主要流入方向，與港股弱勢形成對比。",
+      "uri": "https://orientink.substack.com/p/national-team-backstop-meets-computing"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-02",
+      "title": "晶片股創近三十年最佳12月開局 費半12月1日漲4.7%",
+      "content": "費城半導體指數12月1日上漲4.7%，創1998年以來最佳12月初表現。分析指半導體估值已降至低點、需求樂觀支撐板塊，但美國政策風險（出口管制、轉運調查）可能形成擾動。世界半導體行業協會預測2027年全球半導體銷售額達2.5986萬億美元，按年增長44.1%。",
+      "uri": "https://www.cls.cn/detail/2550697"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-02",
+      "title": "AMD警告記憶體短缺或持續至2030年 制約服務器增長",
+      "content": "AMD首席技術官Mark Papermaster在瑞銀全球科技與AI大會表示，行業處於記憶體供應受限環境，部分供應商預計短缺可能持續至2030年，記憶體不足可能限制服務器市場增長。AMD稱2027年增長預測已獲記憶體、基板及先進封裝供應保障，預計2027年服務器業務收入有望翻倍。",
+      "uri": "https://www.cls.cn/detail/2551034"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-03",
+      "title": "外資機構密集發佈2027展望：增長有韌性 投資難度提升",
+      "content": "貝萊德、路博邁、安聯、富達、景順等多家外資機構陸續發佈2027年投資展望，普遍判斷全球經濟仍具韌性，但提示通脹黏性、利率高位與資金成本上升正抬高各類資產回報門檻，「審慎甄選」「保持靈活」成共同表述。AI仍是核心主線，但關注點已由基礎設施建設轉向投資「兌現」——龐大資本開支能否轉化為實際盈利與資本回報。",
+      "uri": "https://www.cls.cn/detail/2551353"
     }
   ]
 }
