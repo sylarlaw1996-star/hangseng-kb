@@ -1,111 +1,119 @@
 {
-  "fetchedAt": "2026-12-03T07:32:00+08:00",
-  "total": 15,
+  "fetchedAt": "2026-12-04T07:31:09+08:00",
+  "total": 16,
   "items": [
     {
-      "source": "財聯社",
+      "source": "CNBC",
       "time": "2026-12-03",
-      "title": "美股收盤：道指日線七連漲 標普微跌 納指跌0.45%",
-      "content": "美股三大指數收盤漲跌不一：道指漲0.63%，標普500指數跌0.04%，納指跌0.45%，道指日線七連漲。Anthropic漲近1%，連漲五天並再創收盤新高。板塊明顯輪動，資金由晶片與AI基建流向醫療、公用及必需消費等防禦板塊。",
-      "uri": "https://www.cls.cn/detail/2551318"
+      "title": "伊朗威脅若能源設施受襲將摧毀區內全部能源基建",
+      "content": "伊朗武裝部隊總參謀長 Abdollahi 表示，若伊朗電廠或能源設施被打擊，區內所有能源基建（包括石油碼頭）都將被摧毀，並稱「無需封鎖霍爾木茲，因為已無東西可運」。美伊在霍爾木茲的衝突強度已升至夏季以來最高，11 月下半月至少 15 艘商船遭襲，美軍每日平均攔截約 12 架無人機；特朗普表示不再尋求與德黑蘭達成協議。IMO 統計開戰至今共 150 起事件、26 名船員死亡。",
+      "uri": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
     },
     {
-      "source": "The Library Media",
+      "source": "CBS News",
       "time": "2026-12-02",
-      "title": "道指收報51,257.32點 費城半導體指數單日跌2.59%",
-      "content": "12月2日美股收盤：道指51,257.32點漲321.99點（+0.63%），標普500報7,401.26點跌0.04%，納指報24,689.01點跌0.45%，羅素2000漲0.55%。費城半導體指數跌2.59%，醫療保健漲1.65%、公用漲1.39%、必需消費漲1.27%，科技跌0.89%。英偉達跌3.16%至151.72美元，Alphabet跌2.78%。Salesforce盤後跌約10%。",
-      "uri": "https://thelibraryestate.com/united-states-markets-closing-report-dow-rises-a-seventh-day-as-nvidia-drag-pulls-nasdaq-lower-dec-2-2026/"
+      "title": "伊朗稱 24 小時內 4 艘油輪在霍爾木茲觸雷",
+      "content": "伊朗方面稱過去 24 小時內有 4 艘油輪在霍爾木茲海峽觸及水雷受損，儘管美軍提供護航。美方對伊實施海上封鎖與經濟制裁，但海峽通航安全仍未恢復，船東與保險市場對中東航線的風險定價持續上升。",
+      "uri": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
     },
     {
-      "source": "The Guardian",
-      "time": "2026-12-02",
-      "title": "黃仁勳承認英偉達芯片被轉運至中國 推翻此前否認",
-      "content": "英偉達CEO黃仁勳在眾議院閉門聽證中承認部分芯片已被轉運至中國，逆轉公司此前的否認立場，消息震動AI行業並引發全球股市波動。黃仁勳將於週四（12月3日）在參議院銀行委員會公開作證，晶片出口管制與轉運調查成為本周最大政策風險點。",
-      "uri": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls"
+      "source": "Wikipedia: 2026 Iran war",
+      "time": "2026-12-04",
+      "title": "霍爾木茲商業航運量仍較戰前低約 65%",
+      "content": "截至 11 月中，通過霍爾木茲海峽的商業航運量仍較戰前水平低約 65%，區內自開戰以來已錄得 136 起海上安全事件。供應鏈繞行與保險成本成為中東原油與天然氣出口的結構性瓶頸，短期難以恢復正常。",
+      "uri": "https://en.wikipedia.org/wiki/2026_Iran_war"
     },
     {
-      "source": "財聯社",
+      "source": "Wisevoter / TradingEconomics",
       "time": "2026-12-03",
-      "title": "黃仁勳現身英偉達GTC大會 強調開放AI模型重要性",
-      "content": "黃仁勳12月2日出席英偉達GTC開發者大會，強調AI技術需要加快發展，並再次強調開放AI模型的重要性。同日AMD首席技術官表示記憶體供應緊張可能持續至2030年，預計2030年服務器CPU市場規模達2,200億美元；谷歌宣布投資170億美元在佐治亞州開發新數據中心園區。",
-      "uri": "https://www.cls.cn/detail/2551334"
+      "title": "布蘭特原油三日連漲後於 95 美元附近震盪",
+      "content": "布蘭特原油 12 月 3 日一度升至 95.87 美元，為連續第三個交易日上漲，霍爾木茲緊張局勢推升地緣風險溢價；但其後交易員獲利回吐，日內回落至 94.7–95.3 美元區間，WTI 約 85–86 美元。市場在「供應中斷風險」與「需求轉弱」之間拉鋸。",
+      "uri": "https://wisevoter.com/world/2026/12/03/oil-rises-us-iran-hormuz-tensions"
     },
     {
-      "source": "財聯社",
+      "source": "STL.News / USPress",
       "time": "2026-12-03",
-      "title": "Meta接近與Crux AI達成協議 租賃AI芯片涉資數百億美元",
-      "content": "據知情人士，Meta接近與Crux AI達成協議，租賃其AI芯片，涉及約375兆瓦算力容量，交易總值預計達數百億美元。Crux AI由黑石與Alphabet共同支持。Meta同時接近與谷歌雲敲定另一項算力協議。AI算力租賃正取代自建成為 hyperscaler 的主要擴張路徑。",
-      "uri": "https://www.cls.cn/detail/2551301"
+      "title": "美股 12 月 3 日收盤分歧，納指與標普收復早盤跌幅",
+      "content": "週四美股分化：納指與標普 500 自早盤弱勢中回升，道指與羅素 2000 收低。國會對英偉達的審查、數字加密前景的擔憂，加上企業財報差異，令資金聚焦個股而非大盤方向。市場等待週五 11 月非農就業報告。",
+      "uri": "https://www.uspress.news/stock-market-closing-report-december-3-2026/"
     },
     {
-      "source": "財聯社",
-      "time": "2026-12-02",
-      "title": "美國11月ADP就業僅增7.6萬 不及預期 金銀直線拉升",
-      "content": "美國11月ADP就業人數增加7.6萬人，預估8萬人，前值8.6萬人，就業動能放緩。數據公佈後現貨白銀日內漲幅擴大至4%報44.87美元/盎司，現貨黃金漲1.88%報3,674.29美元/盎司。就業轉弱與通脹3.8%並存，滯脹交易特徵明顯。",
-      "uri": "https://www.cls.cn/detail/2551199"
-    },
-    {
-      "source": "財聯社",
-      "time": "2026-12-02",
-      "title": "美元指數升至104.794 創2025年3月以來最高",
-      "content": "12月2日美元指數升至104.794，創2025年3月以來最高水平。在聯儲12月加息概率約95%、美債長端收益率重返5%以上的背景下，美元強勢對新興市場貨幣與港股形成雙重壓力。",
-      "uri": "https://www.cls.cn/detail/2550975"
-    },
-    {
-      "source": "New York Times",
-      "time": "2026-12-02",
-      "title": "霍爾木茲海峽戰鬥強度升至夏季以來最高 美軍出現傷亡",
-      "content": "美伊圍繞霍爾木茲海峽的衝突強度升至今年夏季以來最高水平，美軍方面出現人員傷亡。伊朗持續攻擊船只與美方無人機，美軍對其認定布雷船隻實施打擊。海峽商業航運量仍較戰前低約65%，油氣供應風險溢價重新定價。",
-      "uri": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html"
-    },
-    {
-      "source": "The Guardian",
-      "time": "2026-12-02",
-      "title": "伊朗領導層誓言打破美國海上封鎖 國內抗議風險升溫",
-      "content": "伊朗領導層公開誓言打破美國在霍爾木茲海峽的海上封鎖，同時政府正為可能爆發的街頭抗議做準備。伊朗方面表示外交是解決與美以衝突的唯一途徑，但特朗普已拒絕相關方案，外交路徑基本關閉。",
-      "uri": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests"
-    },
-    {
-      "source": "財聯社",
+      "source": "Trading Economics",
       "time": "2026-12-03",
-      "title": "基輔遭俄軍襲擊 德國駐烏大使館受損",
-      "content": "烏克蘭基輔市軍事管理局通報，12月2日俄軍對基輔發動襲擊造成人員傷亡，烏方與德方均稱德國駐烏克蘭大使館在襲擊中受損，俄方暫未回應。歐洲地緣風險與中東衝突同時發酵，避險資產需求上升。",
-      "uri": "https://www.cls.cn/detail/2551350"
+      "title": "港股恒指跌 0.77% 至 22,488 點",
+      "content": "香港恒生指數 12 月 3 日收報 22,488 點，較前一交易日下跌 0.77%，延續 12 月開局偏弱格局；恒生科技同步走低，汽車與科網股為主要拖累，半導體與高息內需相對抗跌。",
+      "uri": "https://tradingeconomics.com/hong-kong/stock-market"
     },
     {
-      "source": "Investing.com 香港",
-      "time": "2026-12-02",
-      "title": "恒指收跌0.6%報22,663點 汽車鋰電大跌 半導體逆市活躍",
-      "content": "12月2日港股收市：恒生指數收報22,663.35點，跌137.54點或0.6%；恒生科技指數收報3,540.35點，跌1.3%（盤中一度跌2.6%）；國企指數跌0.92%報7,605點。汽車股與鋰電股大跌，比亞迪、吉利、蔚來跌幅顯著；半導體產業鏈股全天活躍，醫藥股逆市上升。",
-      "uri": "https://hk.investing.com/news/stock-market-news/article-1786073"
+      "source": "Business Recorder",
+      "time": "2026-12-03",
+      "title": "A 股整固，科技股在芯片股帶動下跑贏",
+      "content": "內地股市連日整固，科技板塊在國產芯片股帶動下表現突出。北京上週承諾支持資本市場的措施仍在發揮托底作用，市場對政策後續落地（包括長期資金入市）保持期待，但成交與人氣未見明顯放大。",
+      "uri": "https://www.brecorder.com/news/40451798/china-stocks-consolidate-tech-shares-outperform-on-chipmaker-gains"
     },
     {
-      "source": "Orientink",
-      "time": "2026-12-02",
-      "title": "A股12月2日：上證漲0.40% 科創50漲1.90% 成交1.82萬億",
-      "content": "12月2日A股在國家隊托底信號與AI算力需求帶動下輪動上行：上證指數漲0.40%，科創50漲1.90%，全市場成交1.82萬億元。硬件設備與半導體為資金主要流入方向，與港股弱勢形成對比。",
-      "uri": "https://orientink.substack.com/p/national-team-backstop-meets-computing"
+      "source": "Finimize",
+      "time": "2026-12-03",
+      "title": "AI 芯片審查重啟，科創 50 下跌 1%",
+      "content": "有關英偉達芯片流向中國內地的報道令 AI 芯片審查再度升溫，上證科創 50 指數下跌 1%。個別材料股逆勢走強，GRINM Semiconductor Materials 因其 2026–2028 年規劃上漲 6%，顯示資金在政策風險與國產替代邏輯之間快速切換。",
+      "uri": "https://finimize.com/content/china-tech-stocks-slipped-as-ai-chip-scrutiny-returned"
     },
     {
-      "source": "財聯社",
-      "time": "2026-12-02",
-      "title": "晶片股創近三十年最佳12月開局 費半12月1日漲4.7%",
-      "content": "費城半導體指數12月1日上漲4.7%，創1998年以來最佳12月初表現。分析指半導體估值已降至低點、需求樂觀支撐板塊，但美國政策風險（出口管制、轉運調查）可能形成擾動。世界半導體行業協會預測2027年全球半導體銷售額達2.5986萬億美元，按年增長44.1%。",
-      "uri": "https://www.cls.cn/detail/2550697"
+      "source": "Yahoo Finance",
+      "time": "2026-12-03",
+      "title": "台積電受中國管制與英偉達審查拖累下挫",
+      "content": "台積電股價 12 月 2 日下滑，中國方面的出口管制與對英偉達的審查同時打擊芯片股情緒。台積電年初至今仍上漲約 24%，但短線受政策消息主導，亞洲半導體板塊波動加大。",
+      "uri": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-24-tsm-stock-191244235.html"
     },
     {
-      "source": "財聯社",
+      "source": "CM Elite Group",
       "time": "2026-12-02",
-      "title": "AMD警告記憶體短缺或持續至2030年 制約服務器增長",
-      "content": "AMD首席技術官Mark Papermaster在瑞銀全球科技與AI大會表示，行業處於記憶體供應受限環境，部分供應商預計短缺可能持續至2030年，記憶體不足可能限制服務器市場增長。AMD稱2027年增長預測已獲記憶體、基板及先進封裝供應保障，預計2027年服務器業務收入有望翻倍。",
-      "uri": "https://www.cls.cn/detail/2551034"
+      "title": "本週財報焦點：Marvell、CrowdStrike、Salesforce、Snowflake",
+      "content": "本週（11 月 30 日至 12 月 4 日）美股重磅財報包括 12 月 1 日盤後的 Marvell 與 CrowdStrike、12 月 2 日的 Salesforce 與 Snowflake。12 月餘下時間，市場將聚焦博通、美光、Costco 與 Oracle，AI 資本開支與存儲週期是核心看點。",
+      "uri": "https://www.cmelitegroup.com/knowledge-hub/earnings-this-week/"
+    },
+    {
+      "source": "Trading Economics / BEA",
+      "time": "2026-11-27",
+      "title": "美國 10 月 PCE 按年 3.8%，核心通脹仍高於目標",
+      "content": "美國 10 月 PCE 物價指數按年升 3.8%，較 8 月的 3.7% 加快；9 月核心 PCE 按年 3.1%。通脹仍接近聯儲 2% 目標的兩倍，是 12 月 9 日議息決定加息的關鍵依據，亦令長端利率維持高位。",
+      "uri": "https://tradingeconomics.com/united-states/pce-price-index-annual-change"
     },
     {
       "source": "財聯社",
       "time": "2026-12-03",
-      "title": "外資機構密集發佈2027展望：增長有韌性 投資難度提升",
-      "content": "貝萊德、路博邁、安聯、富達、景順等多家外資機構陸續發佈2027年投資展望，普遍判斷全球經濟仍具韌性，但提示通脹黏性、利率高位與資金成本上升正抬高各類資產回報門檻，「審慎甄選」「保持靈活」成共同表述。AI仍是核心主線，但關注點已由基礎設施建設轉向投資「兌現」——龐大資本開支能否轉化為實際盈利與資本回報。",
-      "uri": "https://www.cls.cn/detail/2551353"
+      "title": "美國上週首次申領失業救濟 18.1 萬人 創 1969 年以來最低",
+      "content": "財聯社 12 月 3 日電，美國上週首次申領失業救濟人數為 18.1 萬人，為 1969 年以來最低水平，低於市場預期的 19.2 萬人，前值 18.9 萬人。就業市場極度收緊，支持聯儲 12 月繼續加息。",
+      "uri": "https://www.cls.cn/detail/2552425"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-04",
+      "title": "特朗普：美聯儲應該降低利率",
+      "content": "財聯社 12 月 4 日電，美國總統特朗普稱，當早接到美聯儲主席沃什的電話，並表示美聯儲應該降低利率。白宮公開施壓與聯儲 12 月加息的預期形成明顯衝突，市場對政策獨立性的關注升溫。",
+      "uri": "https://www.cls.cn/detail/2552545"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-03",
+      "title": "現貨黃金日內漲 3% 報 3,770 美元 白銀漲 4.70%",
+      "content": "財聯社 12 月 3 日電，現貨黃金日內漲幅擴大至 3%，報 3,770.42 美元/盎司；現貨白銀漲 4.70%，報 46.59 美元/盎司。通脹黏性、聯儲加息不確定性與地緣風險共同推動貴金屬急升。",
+      "uri": "https://www.cls.cn/detail/2552416"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-03",
+      "title": "比特幣跌破 5.2 萬美元 全網合約爆倉 16.53 億美元",
+      "content": "加密貨幣市場暴跌，比特幣報 51,552 美元，24 小時跌 13.65%，創 2024 年 10 月以來新低；以太坊跌 10.74%，Solana 跌 13.19%。過去 12 小時全網合約爆倉 16.53 億美元，其中多單爆倉 15.31 億美元，BTC 爆倉 10.92 億美元。",
+      "uri": "https://www.cls.cn/detail/2552358"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-03",
+      "title": "人行 12 月 4 日開展 8,000 億元買斷式逆回購；港交所討論增設交易時段",
+      "content": "財聯社 12 月 3 日晚間精選：1、央行將於 12 月 4 日開展 8,000 億元買斷式逆回購操作，期限 3 個月；2、港交所將討論增設早間交易時段（上午 6 時至 9 時）與晚間交易時段（下午 6 時至凌晨 1 時）；3、世界氣象組織稱有記錄以來最強厄爾尼諾預計持續至 2027 年 3 月。",
+      "uri": "https://www.cls.cn/detail/2552430"
     }
-  ]
+  ],
+  "clsAppendedAt": "2026-12-04"
 }
