@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T23:30:59.909Z",
-  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T23:31:05.626Z",
+  "date": "2026-12-07",
   "indices": [
     {
       "sym": "^GSPC",
@@ -177,8 +177,8 @@
       "price": 5241.55,
       "changePct": -5.01,
       "prevClose": 5518.27001953125,
-      "high": 5682.55,
-      "low": 5226.87,
+      "high": 0,
+      "low": 0,
       "currency": "KRW",
       "ts": 1796382340
     },
@@ -189,13 +189,13 @@
       "region": "AU",
       "cc": "AUD",
       "market": "亞太",
-      "price": 9161.9,
-      "changePct": 0,
+      "price": 9197,
+      "changePct": 0.38,
       "prevClose": 9161.900390625,
-      "high": 9194.8,
-      "low": 9121.6,
+      "high": 9199.3,
+      "low": 9161.9,
       "currency": "AUD",
-      "ts": 1796366265
+      "ts": 1796598645
     },
     {
       "sym": "^TWII",
@@ -282,8 +282,8 @@
       "price": 6201.54,
       "changePct": -0.31,
       "prevClose": 6221.009765625,
-      "high": 6240.98,
-      "low": 6175.57,
+      "high": 0,
+      "low": 0,
       "currency": "EUR",
       "ts": 1796403600
     }
@@ -294,78 +294,78 @@
       "name": "黃金期貨",
       "unit": "美元/盎司",
       "type": "commodity",
-      "price": 3783.3,
-      "changePct": 0.33,
-      "prevClose": 3770.89990234375,
-      "high": 3821.8,
-      "low": 3653.6,
+      "price": 3829.5,
+      "changePct": 1.22,
+      "prevClose": 3783.300048828125,
+      "high": 3836.1,
+      "low": 3810.1,
       "currency": "USD",
-      "ts": 1796421598
+      "ts": 1796599263
     },
     {
       "sym": "CL=F",
       "name": "WTI原油",
       "unit": "美元/桶",
       "type": "commodity",
-      "price": 83.15,
-      "changePct": -1.43,
-      "prevClose": 84.36000061035156,
-      "high": 84.58,
-      "low": 81.65,
+      "price": 83.04,
+      "changePct": -0.13,
+      "prevClose": 83.1500015258789,
+      "high": 83.4,
+      "low": 82.83,
       "currency": "USD",
-      "ts": 1796421598
+      "ts": 1796599243
     },
     {
       "sym": "BZ=F",
       "name": "布蘭特原油",
       "unit": "美元/桶",
       "type": "commodity",
-      "price": 91.63,
-      "changePct": -1.41,
-      "prevClose": 92.94000244140625,
-      "high": 93.13,
-      "low": 90,
+      "price": 91.38,
+      "changePct": -0.27,
+      "prevClose": 91.62999725341797,
+      "high": 91.78,
+      "low": 91.21,
       "currency": "USD",
-      "ts": 1796421570
+      "ts": 1796599061
     },
     {
       "sym": "SI=F",
       "name": "白銀期貨",
       "unit": "美元/盎司",
       "type": "commodity",
-      "price": 46.123,
-      "changePct": 0.43,
-      "prevClose": 45.92599868774414,
-      "high": 46.605,
-      "low": 43.2,
+      "price": 46.95,
+      "changePct": 2.77,
+      "prevClose": 45.68299865722656,
+      "high": 47.15,
+      "low": 46.29,
       "currency": "USD",
-      "ts": 1796421598
+      "ts": 1796599263
     },
     {
       "sym": "HG=F",
       "name": "銅期貨",
       "unit": "美元/磅",
       "type": "commodity",
-      "price": 5.6555,
-      "changePct": 0.67,
-      "prevClose": 5.618000030517578,
-      "high": 5.7005,
-      "low": 5.4935,
+      "price": 5.68,
+      "changePct": 1.83,
+      "prevClose": 5.578000068664551,
+      "high": 5.682,
+      "low": 5.6435,
       "currency": "USD",
-      "ts": 1796421581
+      "ts": 1796599253
     }
   ],
   "fx": [
     {
       "sym": "USDHKD=X",
       "pair": "美元/港元",
-      "price": 7.8346,
-      "changePct": 0.01,
+      "price": 7.8329,
+      "changePct": -0.02,
       "prevClose": 7.834099769592285,
       "high": 7.8346,
-      "low": 7.8346,
+      "low": 7.8322,
       "currency": "HKD",
-      "ts": 1796508035
+      "ts": 1796599861
     },
     {
       "sym": "USDCNY=X",
@@ -373,76 +373,76 @@
       "price": 6.6548,
       "changePct": -0.08,
       "prevClose": 6.659999847412109,
-      "high": 6.6693,
+      "high": 6.6696,
       "low": 6.6548,
       "currency": "CNY",
-      "ts": 1796506350
+      "ts": 1796592747
     },
     {
       "sym": "USDCNH=X",
       "pair": "美元/離岸人民幣",
-      "price": 6.665,
-      "changePct": 0.07,
+      "price": 6.666,
+      "changePct": 0.09,
       "prevClose": 6.6602,
-      "high": 6.6736,
-      "low": 6.6586,
+      "high": 6.6663,
+      "low": 6.6637,
       "currency": "CNH",
-      "ts": 1796421570
+      "ts": 1796599864
     },
     {
       "sym": "EURUSD=X",
       "pair": "歐元/美元",
-      "price": 1.083,
-      "changePct": -0.13,
-      "prevClose": 1.0844104290008545,
-      "high": 1.0859,
-      "low": 1.0796,
+      "price": 1.0824,
+      "changePct": 0.1,
+      "prevClose": 1.0813149213790894,
+      "high": 1.083,
+      "low": 1.0817,
       "currency": "USD",
-      "ts": 1796423350
+      "ts": 1796599807
     },
     {
       "sym": "USDJPY=X",
       "pair": "美元/日圓",
-      "price": 160.706,
-      "changePct": 0.08,
-      "prevClose": 160.5780029296875,
-      "high": 161.166,
-      "low": 160.367,
+      "price": 160.723,
+      "changePct": -0.13,
+      "prevClose": 160.93499755859375,
+      "high": 160.731,
+      "low": 160.625,
       "currency": "JPY",
-      "ts": 1796421585
+      "ts": 1796599864
     },
     {
       "sym": "GBPUSD=X",
       "pair": "英鎊/美元",
-      "price": 1.2988,
-      "changePct": 0.17,
+      "price": 1.2985,
+      "changePct": 0.15,
       "prevClose": 1.2965795993804932,
-      "high": 1.2988,
-      "low": 1.2988,
+      "high": 1.299,
+      "low": 1.2978,
       "currency": "USD",
-      "ts": 1796513409
+      "ts": 1796599807
     },
     {
       "sym": "AUDUSD=X",
       "pair": "澳元/美元",
-      "price": 0.6586,
-      "changePct": -0.52,
+      "price": 0.6588,
+      "changePct": -0.49,
       "prevClose": 0.6620398759841919,
-      "high": 0.6586,
-      "low": 0.6586,
+      "high": 0.6591,
+      "low": 0.6581,
       "currency": "USD",
-      "ts": 1796509808
+      "ts": 1796599807
     },
     {
       "sym": "DX-Y.NYB",
       "pair": "美元指數",
-      "price": 104.945,
-      "changePct": -0.09,
-      "prevClose": 105.04000091552734,
-      "high": 105.308,
-      "low": 104.65,
+      "price": 104.97,
+      "changePct": 0.07,
+      "prevClose": 104.9000015258789,
+      "high": 104.978,
+      "low": 104.951,
       "currency": "USD",
-      "ts": 1796421599
+      "ts": 1796599263
     }
   ]
 }
