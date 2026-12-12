@@ -1,111 +1,132 @@
 {
-  "fetchedAt": "2026-12-12T07:35:00+08:00",
-  "total": 15,
+  "fetchedAt": "2026-12-13T07:44:00+08:00",
+  "total": 18,
   "items": [
     {
       "source": "財聯社",
       "time": "2026-12-12",
-      "title": "多位美聯儲官員呼籲繼續加息，庫克：至少還應加息兩到三次",
-      "content": "美聯儲理事庫克表示，迄今為止的加息幅度仍不夠，至少還應加息兩到三次；理事沃勒稱12月加息25基點、明年1月再加25基點，相當於12月一次更大幅度加息；古爾斯比稱加息行動絕對有可能遲了。",
-      "uri": "https://www.cls.cn/detail/2560354"
+      "title": "伊朗革命衛隊稱一超級油輪在霍爾木茲海峽觸雷起火",
+      "content": "伊朗伊斯蘭革命衛隊海軍12月12日稱，11日晚一艘載有超過200萬桶原油的「違規」超級油輪在霍爾木茲海峽南部觸雷爆炸起火，機艙嚴重受損並被棄置。聲明並指責美方要求油輪不公布事件。這意味著海峽通航風險已由「軍事摩擦」實質轉為「商業航運中斷」，油價風險溢價將持續。",
+      "uri": "https://www.cls.cn/detail/2560525"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-13",
+      "title": "伊朗稱一架美軍MQ-9無人機在布什爾以南被擊落",
+      "content": "伊朗革命衛隊12月12日宣布擊落一架侵入布什爾以南領空的美軍MQ-9無人機，並警告伊朗領空是「紅線」。這是霍爾木茲危機中美伊直接軍事對抗的最新升級，市場需提防由無人機事件引發的報復循環。",
+      "uri": "https://www.cls.cn/detail/2560567"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-13",
+      "title": "也門胡塞武裝稱對沙特實施五次軍事行動，打擊能源設施",
+      "content": "胡塞武裝12月12日稱對沙特能源設施、港口及部隊駐地實施五次打擊，沙特主導多國聯軍稱已攔截來襲導彈與無人機。中東衝突由霍爾木茲擴散至紅海與沙特本土能源設施，油氣供應風險由單點變為多點。",
+      "uri": "https://www.cls.cn/detail/2560575"
     },
     {
       "source": "財聯社",
       "time": "2026-12-12",
-      "title": "交易員基本撤銷對美聯儲2027年加息超過兩次的押注",
-      "content": "利率期貨顯示，交易員已基本撤銷對美聯儲2027年加息超過兩次的押注，與官員連番放鷹形成分歧。市場對2027年終端利率的定價較點陣圖更溫和。",
-      "uri": "https://www.cls.cn/detail/2560291"
+      "title": "美聯儲巴爾金警告明年首季通脹可能反覆，多位官員支持繼續加息",
+      "content": "聯儲局巴爾金12日警告明年第一季度通脹可能出現反覆。此前多位聯儲官員呼籲繼續加息，12月點陣圖暗示明年或再加息兩次；古爾斯比亦擔心應對通脹步伐已落後。利率路徑已由「何時減息」轉為「是否再加」，這是當前估值壓力的根源。",
+      "uri": "https://www.cls.cn/detail/2560543"
     },
     {
       "source": "財聯社",
       "time": "2026-12-12",
-      "title": "美股三大指數收盤漲跌不一，費城半導體指數大漲超4%",
-      "content": "美股12月11日收盤漲跌不一：納指漲1.09%報23587.96，標普500漲0.27%報7066.17，道指跌0.32%。費城半導體指數大漲4.24%，晶片股全面反彈，帶動指數自前一日近3%的跌幅中企穩。",
-      "uri": "https://www.cls.cn/detail/2560342"
+      "title": "財政部：明年實施更加積極有效的財政政策，發行超長期特別國債",
+      "content": "財政部部長藍佛安12月11日主持黨組會議，研究落實中央經濟工作會議精神，明確明年實施更加積極有效的財政政策，保持適當赤字、債務規模與支出強度，發行超長期特別國債支持「兩重」「兩新」，安排地方專項債用於項目建設及清理拖欠企業賬款。政策前置發力利好基建與內需板塊。",
+      "uri": "https://www.cls.cn/detail/2560546"
     },
     {
-      "source": "財聯社",
-      "time": "2026-12-11",
-      "title": "國際油價重挫，WTI跌7.14%報76.06美元，布油失守85美元",
-      "content": "國際油價延續大跌，WTI原油期貨跌7.14%報每桶76.058美元，布倫特原油期貨跌6.77%報84.071美元，為8月以來首次跌破85美元。美國原油庫存大幅累積，供應過剩憂慮完全壓過霍爾木茲海峽航運風險。",
-      "uri": "https://www.cls.cn/detail/2560256"
-    },
-    {
-      "source": "財聯社",
-      "time": "2026-12-11",
-      "title": "納斯達克中國金龍指數漲幅擴大至3%，百度、理想漲超7%",
-      "content": "中概股延續強勢，納斯達克中國金龍指數漲3%，百度漲7.02%、理想汽車漲7.70%、小鵬漲4.16%、蔚來漲4.23%、嗶哩嗶哩漲4.25%、阿里漲2.61%、京東漲2.99%。",
-      "uri": "https://www.cls.cn/detail/2560271"
-    },
-    {
-      "source": "財聯社",
+      "source": "Wikipedia / Al Jazeera",
       "time": "2026-12-12",
-      "title": "OpenAI著眼2027年初進行IPO",
-      "content": "據報道，OpenAI著眼於2027年初進行IPO。此前OpenAI剛發布新一代Astra模型GPT-6.3 Astra，並宣布Anthropic智能體即將全球開放，AI資本化與商業化節奏同步加速。",
-      "uri": "https://www.cls.cn/detail/2560353"
+      "title": "霍爾木茲海峽衝突升級，伊朗強化對過往船隻打擊",
+      "content": "2026年美以對伊朗軍事行動後形成的霍爾木茲海峽危機持續惡化。12月8日至11日波斯灣海上咽喉摩擦明顯升溫，德黑蘭加強對未經其許可通行船隻的攻擊，有報道指美軍在該區域受損程度超出公開披露。特朗普就伊朗與阿曼商討聯合收取海峽通行費一事威脅「炸毀」阿曼。全球約兩成海運石油經此通道，供應中斷風險成為當前油價與避險資產的主要驅動。",
+      "uri": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
     },
     {
-      "source": "財聯社",
+      "source": "Time",
+      "time": "2026-12-03",
+      "title": "報道指霍爾木茲交戰強度超過美方公開披露",
+      "content": "Time 報道稱美軍在霍爾木茲海峽周邊交戰中可能承受比公開披露更大的損失，伊朗方面表示正為進一步行動作準備。市場關注衝突是否由「有限打擊」演變為長期封鎖，這將直接影響油輪保費、航運成本與全球通脹路徑。",
+      "uri": "https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/"
+    },
+    {
+      "source": "Portfolio Terminal",
+      "time": "2026-12-07",
+      "title": "標普500跌1.02%至7,222.54，較10月6日紀錄低7.63%",
+      "content": "12月7日美股三大指數齊跌：標普500收7,222.54（-1.02%），道指收50,420.61，納指收23,826.04。標普較10月6日歷史高位7,818.93回落約7.6%，AI相關估值消化與地緣風險同時施壓。",
+      "uri": "https://portfolio-terminal.com/markets/stock-market-close/december-7-2026"
+    },
+    {
+      "source": "Motley Fool",
+      "time": "2026-12-10",
+      "title": "標普500 12月9日收7,258.07，仍距10月高位約7%",
+      "content": "標普500於12月9日收報7,258.07，較10月紀錄低約7%。市場正處於98年來僅出現5次的年線連漲形態，歷史統計顯示次年回報分化明顯，投資者對年末倉位調整趨於謹慎。",
+      "uri": "https://www.fool.com/investing/2026/12/10/the-stock-market-is-closing-in-on-a-streak-seen-only-5-times-in-98-years-history-says-what-the-following-year-brought/"
+    },
+    {
+      "source": "BBN Times",
       "time": "2026-12-11",
-      "title": "英偉達擬不再向區域雲服務商直接出售芯片，黃仁勳承諾收緊AI芯片管控",
-      "content": "英偉達擬不再向「區域雲服務商」直接出售芯片，黃仁勳承諾收緊AI芯片管控；外交部回應稱中國科技發展靠自主創新和開放合作。同時IBM稱未來十年量子計算業務年收入有望達300億美元。",
-      "uri": "https://www.cls.cn/detail/2560165"
+      "title": "恒指收22,424.43跌0.08%，恒生科技逆市升0.74%",
+      "content": "恒生指數12月11日收報22,424.43，跌18.86點或0.08%，友邦拖累大市，消費股走強；恒生科技指數升0.74%至3,549.10。恒指年初至今表現疲弱，較一年前25,434.23低約11.8%，2026年至今均值約25,112。",
+      "uri": "https://www.bbntimes.com/financial/hong-kong-stock-exchange-hang-seng-index-slips-0-08-to-22-424-43-as-aia-drags-while-consumer-stocks-rally"
     },
     {
-      "source": "財聯社",
+      "source": "Trading Economics",
       "time": "2026-12-11",
-      "title": "央行：綜合運用降準降息等多種貨幣政策工具，保持流動性充裕",
-      "content": "人民銀行黨委傳達學習中央經濟工作會議精神，強調實施好適度寬鬆的貨幣政策，綜合運用降準降息等工具保持流動性充裕，保持社會綜合融資成本低位運行，防範匯率短期超調風險。",
-      "uri": "https://www.cls.cn/detail/2560097"
+      "title": "港股12月11日再軟0.88%，恒指報22,227",
+      "content": "Trading Economics 數據顯示港股主指數12月11日跌0.88%至22,227點，連續多日偏軟。市場憂慮內地AI泡沫與外圍利率不確定性，南向資金流入放緩。",
+      "uri": "https://tradingeconomics.com/hong-kong/stock-market"
     },
     {
-      "source": "財聯社",
+      "source": "CNBC",
+      "time": "2026-11-25",
+      "title": "美國10月PCE通脹回升至3.8%，核心PCE 3.1%",
+      "content": "聯儲局偏好的通脹指標10月PCE按年升3.8%，高於8月的3.7%，符合預期；按月0.5%為六個月最大升幅，核心PCE 9月按年3.1%（前值3.0%）。通脹黏性加上油價受地緣因素推升，令市場對2027年利率路徑定價趨於保守。",
+      "uri": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
+    },
+    {
+      "source": "BBN Times",
+      "time": "2026-12-04",
+      "title": "上證跌1.24%至3,618.69，AI芯片股遭拋售，創業板瀉4.5%",
+      "content": "12月4日A股由升轉跌，GPU開發商、芯片材料及光模塊供應商全線下挫，上證綜指收3,618.69（-1.24%），創業板指急瀉4.5%。觸發因素為美國AI板塊融資憂慮及半導體監管預期升溫。",
+      "uri": "https://www.bbntimes.com/financial/sse-composite-falls-1-24-to-3-618-69-as-ai-chip-rout-sweeps-shanghai-chinext-plunges-4-5"
+    },
+    {
+      "source": "Business Recorder",
+      "time": "2026-12-10",
+      "title": "美國收緊科技管制反利國產芯片，A股回升",
+      "content": "華盛頓進一步收緊對華技術限制後，A股投資者反而加大對國產芯片股的押注，滬深股市周四造好。市場邏輯由「需求受損」轉向「國產替代加速」，半導體設備與材料板塊相對強勢。",
+      "uri": "https://www.brecorder.com/news/40452986/china-stocks-rise-as-tighter-us-tech-curbs-intensify-bets-on-local-chipmakers"
+    },
+    {
+      "source": "Business Recorder",
       "time": "2026-12-11",
-      "title": "央行：堅定維護貨幣、債券、股票、外匯等金融市場穩定運行",
-      "content": "人民銀行強調防範處置重點領域金融風險，發揮支持資本市場兩項貨幣政策工具作用，支持中央匯金公司發揮「類平準基金」功能，實施好應對非銀機構債券市場大額贖回的流動性支持工具。",
-      "uri": "https://www.cls.cn/detail/2560091"
+      "title": "AI憂慮壓制科技股，CSI300周線料收跌",
+      "content": "CSI300 半日跌1.2%，全周計跌約0.9%。AI 資本開支可持續性受質疑，加上年底獲利了結，中資科技權重股承壓，恒生科技與A股科創板同步波動放大。",
+      "uri": "https://www.brecorder.com/news/40453153/china-blue-chips-head-for-weekly-loss-as-ai-jitters-hit-tech"
     },
     {
-      "source": "財聯社",
-      "time": "2026-12-11",
-      "title": "何立峰在全國金融系統工作會議強調健全用好資本市場穩市機制",
-      "content": "全國金融系統工作會議12月11日在京召開，何立峰強調統籌推進防風險、強監管，健全用好資本市場穩市機制，促進資本市場平穩運行，強化對經濟高質量發展的金融支持。",
-      "uri": "https://www.cls.cn/detail/2559916"
+      "source": "Newsquawk",
+      "time": "2026-12-13",
+      "title": "下週（12月14-18日）美股焦點業績：ORCL、MU、NKE",
+      "content": "下週重要業績包括甲骨文（ORCL）、美光科技（MU，12月17日盤後，Q1）、耐克（NKE）。美光作為HBM與存儲景氣風向標，其指引將直接影響AI硬件供應鏈情緒；甲骨文雲業務訂單則是AI資本開支驗證的關鍵。",
+      "uri": "https://www.newsquawk.com/headlines/newsquawk-weekly-us-earnings-estimates-14-18th-december-2026-earnings-highlights-for-the-week-include-orcl-mu-nke"
     },
     {
-      "source": "財聯社",
-      "time": "2026-12-12",
-      "title": "避免美國政府停擺的草案在參議院掃清關鍵障礙",
-      "content": "避免聯邦政府停擺的法案在美國參議院掃清關鍵程序障礙，距12月中撥款期限僅餘數日。此前政府停擺風險曾在11月壓制風險偏好。",
-      "uri": "https://www.cls.cn/detail/2560307"
+      "source": "Zacks",
+      "time": "2026-12-10",
+      "title": "標普500第三季盈利按年增29.8%，收入增14.9%",
+      "content": "Q3業績期整體強勁，標普500盈利按年增長29.8%，收入增長14.9%。盈利基本面與股價回調形成背離，說明當前調整主要來自估值與風險溢價，而非盈利下修。",
+      "uri": "https://www.zacks.com/earnings/earnings-calendar"
     },
     {
-      "source": "財聯社",
-      "time": "2026-12-11",
-      "title": "證監會嚴查晶華微財務造假，上交所將啟動退市程序",
-      "content": "證監會對晶華微財務造假作出行政處罰事先告知，擬罰公司1.1億元、5名責任人合計4200萬元並採取3-10年市場禁入；公司觸及重大違法強制退市情形，12月15日起簡稱變更為*ST晶華。",
-      "uri": "https://www.cls.cn/detail/2560143"
-    },
-    {
-      "source": "財聯社",
-      "time": "2026-12-11",
-      "title": "習近平將赴美國出席二十國集團領導人峰會",
-      "content": "12月11日《新聞聯播》報道，習近平將赴美國出席二十國集團領導人峰會。在中美科技管制持續升級背景下，峰會成為觀察雙邊關係階段性緩和的關鍵窗口。",
-      "uri": "https://www.cls.cn/detail/2560132"
-    },
-    {
-      "source": "Investing.com",
-      "time": "2026-12-11",
-      "title": "本週財報：AI基建勝出，軟件與消費指引失望",
-      "content": "Synopsys每股盈利4.42美元勝預期4.12美元，收入26.1億美元同比增約16%，指引樂觀；Adobe收入68.7億美元、每股盈利6.38美元雙超預期，但2027財年指引失望；Birkenstock因指引疲弱盤前暴跌17%。",
-      "uri": "https://www.investing.com/news/stock-market-news/this-weeks-earnings-ai-infrastructure-wins-while-consumer-and-software-guidance-disappoints-93CH-5082604"
-    },
-    {
-      "source": "Time / Al Jazeera",
-      "time": "2026-12-11",
-      "title": "霍爾木茲封鎖未解，伊朗稱不接受條件不會重開",
-      "content": "霍爾木茲海峽仍處封鎖狀態，伊朗表示在其條件被接受前不會重開，並加強對未經許可通行船隻的攻擊；國際海事組織已確認至少150宗涉及商船事故，航運保險成本大幅上升。惟油價因供應過剩預期持續下跌。",
-      "uri": "https://www.aljazeera.com/amp/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+      "source": "BlackRock",
+      "time": "2026-12-01",
+      "title": "BlackRock：地緣新秩序變得更貴，安全與主權成本上升",
+      "content": "BlackRock 12月地緣風險儀表板指出，各國政府與企業為安全、主權與供應鏈韌性支付的成本持續上升，結構性推高通脹中樞與資本開支需求。這是2027年資產配置的核心背景變量，而非短期事件。",
+      "uri": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/interactive-charts/geopolitical-risk-dashboard"
     }
   ]
 }
