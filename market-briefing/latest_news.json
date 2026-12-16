@@ -1,111 +1,125 @@
 {
-  "fetchedAt": "2026-12-16T07:35:00+08:00",
-  "total": 15,
+  "fetchedAt": "2026-12-17T07:32:00+08:00",
+  "total": 17,
   "items": [
     {
+      "source": "Swingfolio",
+      "time": "2026-12-16",
+      "title": "美股收盤：標普500升1.17%，納指升1.48%，芯片股領漲",
+      "content": "12月16日美股三大指數收漲，標普500升1.17%至6,974.08點，納指升1.48%至23,448.50點並重回年初水平上方，道指升0.43%。費城半導體指數大漲近6%，AMD升9.3%、美光升6%，帶動科技股反彈；VIX回落至23.77，金價報3,678美元。",
+      "uri": "https://swingfolio.com/daily/us/2026-12-16/afternoon"
+    },
+    {
+      "source": "Nasdaq.com",
+      "time": "2026-12-16",
+      "title": "週二美股全線下跌，道指回吐2026年全部漲幅",
+      "content": "12月15日美股收市，道指跌1.62%至47,713.51點、標普500跌1.30%至6,893.46點、納指跌0.87%至23,106.43點，11個板塊全部下跌，能源、材料及工業股最弱；市場憂慮聯儲局鷹派立場與AI估值。",
+      "uri": "https://www.nasdaq.com/articles/stock-market-news-dec-16-2026"
+    },
+    {
       "source": "Yahoo Finance",
-      "time": "2026-12-15",
-      "title": "Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets",
-      "content": "美股週二（12月15日）延續跌勢，道指抹去2026年全部漲幅，標普500與納指齊挫。英偉達等AI權重股走低，市場對聯儲局上週加息後的政策路徑及AI估值感到憂慮，投資者同時消化Oracle季績與批發通脹數據。",
-      "uri": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html"
+      "time": "2026-12-16",
+      "title": "標普500錄1950年以來第四差12月開局，聖誕行情仍可期",
+      "content": "標普500在12月首10個交易日累跌4.9%，為1950年以來第四差開局，主要受AI股回調及聯儲局轉鷹拖累；歷史數據顯示年底聖誕行情仍有機會出現。",
+      "uri": "https://finance.yahoo.com/markets/article/the-sp-500-is-having-its-fourth-worst-start-to-december-since-1950-but-history-says-a-santa-claus-rally-could-still-be-coming-125014042.html"
     },
     {
-      "source": "Bloomberg",
-      "time": "2026-12-15",
-      "title": "Stock Market Today: S&P 500 and Nasdaq 100 decline for a second consecutive session",
-      "content": "標普500指數與納斯達克100指數分別下跌1.3%及0.9%，連續第二個交易日收低，反映市場風險偏好轉弱，利率預期重新主導盤面。",
-      "uri": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates"
+      "source": "on.cc 東網",
+      "time": "2026-12-16",
+      "title": "恒指跌169點收報21,956點，盤中21,714點創年內新低",
+      "content": "恒指12月16日低開318點，早段低見21,714點再創年內低位，全日收跌169點或0.77%報21,956點，為逾一年半收市低位；國企指數跌0.63%，恒生科技指數跌1.1%，汽車股受壓、比亞迪跌逾4%，金融股偏軟。",
+      "uri": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216092005584-1216_00822_001.html"
     },
     {
-      "source": "TT News",
-      "time": "2026-12-15",
-      "title": "Oil prices extend decline as Hormuz flows remain resilient",
-      "content": "油價續跌，布倫特原油逼近四個月低位。中東地區經霍爾木茲海峽的原油流動顯示韌性，部分緩解此前因襲擊事件引發的供應中斷憂慮。",
-      "uri": "https://www.ttnews.com/articles/oil-prices-flows-resilient"
+      "source": "Longbridge",
+      "time": "2026-12-16",
+      "title": "A股午後翻紅：創業板指升1.83%，半導體及算力硬件走強",
+      "content": "12月16日A股三大指數低開後回升收漲，創業板指升1.83%，半導體及算力硬件板塊領漲，滬指微升；外圍科技股回穩帶動風險偏好改善。",
+      "uri": "https://longbridge.com/en/news/308881262"
     },
     {
-      "source": "The National",
-      "time": "2026-12-14",
-      "title": "Oil prices rise from four-week low over supply concerns amid escalating Hormuz attacks",
-      "content": "週一油價自四週低位反彈，因霍爾木茲海峽襲擊事件升級，市場重新評估中東供應風險，但反彈力度受限。",
-      "uri": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/"
+      "source": "Trading Economics",
+      "time": "2026-12-16",
+      "title": "WTI原油重上76美元，霍爾木茲海峽流量改善",
+      "content": "WTI原油12月16日升0.33%至76.33美元/桶，自四個月低位反彈；霍爾木茲海峽航運流量改善，沙特、阿布扎比及伊拉克等海灣產油國下調售價以維持份額。",
+      "uri": "https://tradingeconomics.com/commodity/crude-oil"
     },
     {
-      "source": "MLQ.ai",
-      "time": "2026-12-15",
-      "title": "Kospi falls 2.4% and Nikkei 0.8% as AI worries and weak China data hit Asia",
-      "content": "亞洲股市12月15日下挫，KOSPI跌2.4%、日經跌0.8%，首爾、台北及東京芯片股領跌。市場憂慮AI基建資本開支過高及估值偏貴，加上中國經濟數據疲弱，打擊區內風險情緒。",
-      "uri": "https://mlq.ai/news/kospi-falls-24-and-nikkei-08-as-ai-worries-and-weak-china-data-hit-asia/"
+      "source": "ABC News",
+      "time": "2026-12-16",
+      "title": "沙特海岸附近一艘油輪遭襲，UKMTO通報",
+      "content": "英國海事貿易組織（UKMTO）通報，12月16日上午沙特阿拉伯海岸附近一艘油輪遭到襲擊；與此同時科威特軍方報告再遭無人機侵擾，區內航運風險未除。",
+      "uri": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+    },
+    {
+      "source": "Jerusalem Post",
+      "time": "2026-12-16",
+      "title": "伊朗展開行動，試圖突破美軍霍爾木茲海峽封鎖",
+      "content": "伊朗革命衛隊稱封鎖本身即屬戰爭行為，並展開行動突破美國在霍爾木茲海峽的海上封鎖；美伊衝突自2月28日以來持續，海峽通航仍未恢復正常。",
+      "uri": "https://www.jpost.com/middle-east/iran-news/article-918364"
+    },
+    {
+      "source": "Trading Economics",
+      "time": "2026-12-16",
+      "title": "金價跌至3,636美元，較1月紀錄高位低逾30%",
+      "content": "現貨金12月16日跌1.82%至3,636.77美元/盎司，延續2026年大幅回調；金價今年1月曾創5,379至5,589美元的歷史高位，目前較高位低逾30%。",
+      "uri": "https://tradingeconomics.com/commodity/gold"
     },
     {
       "source": "Reuters",
       "time": "2026-12-15",
-      "title": "China's economy limps towards year-end as trade risks mount",
-      "content": "中國11月經濟數據顯示年底增長乏力：工業增加值按年增4.6%、社會消費品零售總額增0.5%，均低於預期；固定資產投資年初至今跌幅擴大至8.9%。貿易風險與內需疲弱持續。",
+      "title": "中國11月經濟數據全面遜預期，年底增長乏力",
+      "content": "中國11月工業增加值按年增4.6%（預期5%）、社會消費品零售總額增0.5%（預期0.7%），固定資產投資年初至今跌幅擴大至8.9%；內需與生產雙雙走弱，市場對政策寬鬆預期升溫。",
       "uri": "https://www.reuters.com/world/chinas-factory-output-slows-november-retail-sales-pick-up-slightly-2026-12-15/"
-    },
-    {
-      "source": "CNBC",
-      "time": "2026-12-15",
-      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-      "content": "中國11月零售銷售按年增0.5%（預期0.7%），工業產出按年增4.6%（預期5%），反映內需與生產雙雙走弱，市場對進一步政策寬鬆的預期升溫。",
-      "uri": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
-    },
-    {
-      "source": "BBN Times",
-      "time": "2026-12-14",
-      "title": "Hang Seng rises 0.47% to 22,332.37 as tech index jumps 2% and Great Wall Motor soars 14%",
-      "content": "恒生指數週一（12月14日）收報22,332.37點，升0.47%；恒生科技指數升2%，長城汽車大漲14%。港股在科技股帶動下反彈。",
-      "uri": "https://www.bbntimes.com/financial/hong-kong-stock-exchange-today-hang-seng-rises-0-47-to-22-332-37-as-tech-index-jumps-2-and-great-wall-motor-soars-14"
     },
     {
       "source": "Investing.com",
       "time": "2026-12-15",
-      "title": "Key earnings reports for the week of Dec 14-18, 2026",
-      "content": "美光科技（Micron）將於12月17日美股收市後公布季績，市場預期每股盈利38.28美元、收入618.3億美元，為本周AI及半導體板塊最重要的業績風向標。",
+      "title": "本周焦點業績：美光12月17日盤後公布季績",
+      "content": "美光科技（Micron）將於12月17日美股收市後公布季績，市場預期每股盈利38.28美元、收入618.3億美元，是本周AI及半導體板塊最重要的風向標。",
       "uri": "https://uk.investing.com/news/stock-market-news/key-earnings-reports-for-the-week-of-dec-1418-2026-93CH-5035810"
     },
     {
       "source": "indmoney",
       "time": "2026-12-15",
-      "title": "Fed raised rates to 4%-4.25% last week; markets eye inflation data",
-      "content": "聯儲局上週議息後加息至4.00%-4.25%區間，市場聚焦後續通脹數據以判斷利率路徑，「higher for longer」與硬着陸風險成為當前主要分歧。",
+      "title": "聯儲局上週加息至4.00%-4.25%，官員稱2027年或進一步收緊",
+      "content": "聯儲局上週議息後加息至4.00%-4.25%區間；威廉姆斯表示需繼續加息遏制通脹，2027年貨幣政策可能進一步收緊，市場對「higher for longer」的憂慮升溫。",
       "uri": "https://www.indmoney.com/blog/us-stocks/us-stock-market-today-december-15-2026"
     },
     {
       "source": "財聯社",
-      "time": "2026-12-16",
-      "title": "習近平將同美國總統特朗普舉行會晤",
-      "content": "當地時間12月15日，國家主席習近平將在邁阿密同美國總統特朗普舉行會晤。G20峰會同日於邁阿密閉幕，英國正式接任下一任G20輪值主席國。",
-      "uri": "https://www.cls.cn/detail/2563194"
+      "time": "2026-12-17",
+      "title": "美股收盤：納指、標普500指數漲超1%，費城半導體指數大漲約6%",
+      "content": "美股三大指數集體收漲，納指漲1.48%，標普500指數漲1.16%，道指漲0.42%，費城半導體指數漲5.99%，芯片股領漲大市。",
+      "uri": "https://www.cls.cn/detail/2564328"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-17",
+      "title": "貝森特：美國股市大跌是民主黨政策與對美聯儲擔憂的結果",
+      "content": "美國財長貝森特表示，近期美股大跌是兩個因素共同作用的結果：民主黨政策以及市場對美聯儲的擔憂；同期美聯儲理事鮑曼稱不反對調整或棄用點陣圖。",
+      "uri": "https://www.cls.cn/detail/2564319"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-17",
+      "title": "高盛預計美聯儲將於2027年1月加息25個基點（此前預測3月）",
+      "content": "隔夜全球要聞：高盛預計美聯儲將於2027年1月加息25個基點，此前預測為3月加息；美國啟動計劃監測人工智能如何影響經濟；OpenAI尋求擴大銀行信貸額度。",
+      "uri": "https://www.cls.cn/detail/2564336"
     },
     {
       "source": "財聯社",
       "time": "2026-12-16",
-      "title": "美聯儲威廉姆斯：需通過繼續加息遏制通脹，2027年貨幣政策可能進一步收緊",
-      "content": "美聯儲威廉姆斯表示，需要通過繼續加息來遏制通脹，2027年貨幣政策可能「進一步收緊」，鷹派表態加深市場對利率長期高企的憂慮。",
-      "uri": "https://www.cls.cn/detail/2563143"
-    },
-    {
-      "source": "財聯社",
-      "time": "2026-12-15",
-      "title": "美國11月PPI同比增長5.7%，低於市場預期",
-      "content": "美國11月生產者價格指數（PPI）同比增長5.7%，預估5.9%，前值6.5%；環比下降0.1%，符合預期。批發通脹邊際放緩。",
-      "uri": "https://www.cls.cn/detail/2563028"
+      "title": "OpenAI尋求擴大銀行信貸額度，部分銀行對增加AI風險敞口持謹慎態度",
+      "content": "據知情人士透露，OpenAI近幾周接洽多家銀行希望擴大信貸額度，但遭到部分銀行抵制，因銀行對AI企業風險敞口轉趨審慎——相關企業實現盈利仍需較長時間。",
+      "uri": "https://www.cls.cn/detail/2564234"
     },
     {
       "source": "財聯社",
       "time": "2026-12-16",
-      "title": "美股收盤：納指、道指年內轉跌，英偉達較10月高點回落超50%",
-      "content": "美股高開低走集體收跌，道指跌1.62%、標普500跌1.3%、納指跌0.87%；納指與道指年內轉跌，英偉達跌超3%，較10月高點回落逾50%，總市值蒸發2.9萬億美元。",
-      "uri": "https://www.cls.cn/detail/2563170"
-    },
-    {
-      "source": "財聯社",
-      "time": "2026-12-15",
-      "title": "Omdia預計普通DRAM芯片價格2026年大漲322%，2027年再漲30%",
-      "content": "Omdia預計普通DRAM芯片價格2026年大漲322%，2027年繼續上漲30%，2028年下跌12%，存儲芯片景氣度與價格走勢成為半導體板塊焦點。",
-      "uri": "https://www.cls.cn/detail/2563038"
+      "title": "美國11月零售銷售環比持平，符合預期",
+      "content": "美國11月零售銷售環比持平，預估持平，前值為0.2%；消費動能邊際走弱，但未見失速。",
+      "uri": "https://www.cls.cn/detail/2564160"
     }
   ]
 }
