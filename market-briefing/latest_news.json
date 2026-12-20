@@ -1,97 +1,146 @@
 {
-  "fetchedAt": "2026-12-20T07:45:00+08:00",
-  "total": 13,
+  "fetchedAt": "2026-12-21T07:30:00+08:00",
+  "total": 20,
   "items": [
     {
-      "source": "CNBC",
-      "time": "2026-12-18",
-      "title": "美股週線收高：標普500漲3.3%，納指漲5.5%",
-      "content": "12月18日美股三大指數收漲，標普500漲1.46%至7,301.33，納指漲1.92%至24,888.18，道指漲1.23%至49,574.63；全週標普500漲3.3%、納指漲5.5%、道指漲1.2%，但仍低於10月6日歷史高位7,818.93。",
-      "uri": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+      "source": "Bloomberg",
+      "time": "2026-12-21",
+      "title": "美參議院通過AI芯片出口管制法案，劍指中國",
+      "content": "美國參議院以一致同意方式通過AI OVERWATCH、MATCH及芯片安全法案，限制中國獲取先進AI芯片及製造設備，並要求外國企業收緊對華設備銷售，法案已送交眾議院表決。",
+      "uri": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes"
     },
     {
-      "source": "The National",
-      "time": "2026-12-19",
-      "title": "油價週線漲約5%：伊朗升級霍爾木茲襲擊，布蘭特原油約90美元",
-      "content": "因伊朗升級在霍爾木茲海峽的襲擊，國際油價本週錄得約5%週線漲幅，布蘭特原油報約90美元/桶，仍遠低於2022年峰值結算價118.03美元；霍爾木茲海峽通行量仍處於極低水平。",
-      "uri": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+      "source": "Bloomberg",
+      "time": "2026-12-21",
+      "title": "亞洲股市承壓：美限制中國AI技術法案威脅科技股漲勢",
+      "content": "美國針對中國獲取AI技術的立法進展，令亞洲股市面臨新一輪壓力，市場擔心芯片限制升級會拖累此前領漲的科技股行情。",
+      "uri": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-21",
+      "title": "胡塞武裝稱襲擊沙特天然氣公司、吉達港、吉贊港及輸油泵站",
+      "content": "也門胡塞武裝稱20日晚實施三次軍事行動，分別打擊沙特天然氣公司及吉達港、吉贊港，以及利雅得東西輸油管線5號泵站，設施受損並引發火災。",
+      "uri": "https://www.cls.cn/detail/2567124"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-21",
+      "title": "伊朗稱霍爾木茲海峽附近兩艘油輪觸雷爆炸",
+      "content": "伊朗革命衛隊海軍稱，20日晚兩艘油輪在霍爾木茲海峽附近觸雷爆炸起火，一艘在海峽蓋奈姆島以北海域，另一艘在海峽以西海域。",
+      "uri": "https://www.cls.cn/detail/2567120"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-21",
+      "title": "布蘭特原油開盤漲0.7%，伊朗加大對船隻襲擊",
+      "content": "12月21日布蘭特原油期貨開盤上漲0.7%，因伊朗加大對霍爾木茲海峽周邊船隻的襲擊力度，地緣風險溢價回升。",
+      "uri": "https://www.cls.cn/detail/2567154"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-21",
+      "title": "CME：美聯儲明年1月加息25基點概率83.8%",
+      "content": "據CME「美聯儲觀察」，美聯儲明年1月維持利率不變概率16.2%，加息25基點概率83.8%；到3月累計加息25基點概率37.0%，累計加息50基點概率58.1%。",
+      "uri": "https://www.cls.cn/detail/2567141"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-20",
+      "title": "商務部：2027年把擴大內需和就業優先擺在突出位置",
+      "content": "商務部黨組擴大會議強調，2027年要把實施擴大內需戰略和就業優先戰略擺在突出位置，推動消費擴容提質，優化消費品以舊換新政策，加快培育銀髮經濟、體驗消費等新增長點。",
+      "uri": "https://www.cls.cn/detail/2567088"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-20",
+      "title": "下週資本市場大事：中國LPR、工業利潤、美股節前通脹考驗",
+      "content": "12月21日公布1年及5年期LPR，前值分別3.0%及3.5%已連18個月不變；12月27日公布1至11月規模以上工業企業利潤；美股聖誕前迎11月PCE通脹考驗。",
+      "uri": "https://www.cls.cn/detail/2567084"
+    },
+    {
+      "source": "CNBC",
+      "time": "2026-12-20",
+      "title": "美股期貨微升：標普期貨漲0.1%，納指期貨漲0.2%",
+      "content": "12月20日美股股指期貨小幅走高，標普500期貨升0.1%，納斯達克100期貨升0.2%，市場關注本週11月PCE數據與節前流動性。",
+      "uri": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-20",
+      "title": "OpenAI遭貸款機構收緊條件，市場擔憂其償債能力",
+      "content": "由於對其未來增長質疑升溫，OpenAI的貸款方要求縮短貸款融資合同期限，市場對其償債能力的擔憂加劇。",
+      "uri": "https://www.cls.cn/detail/2567059"
     },
     {
       "source": "Washington Post",
-      "time": "2026-12-19",
-      "title": "美國封鎖無進展，伊朗擴大對霍爾木茲海峽船隻的襲擊",
-      "content": "伊朗擴大了對霍爾木茲海峽及波斯灣周邊船隻襲擊的範圍與強度，結束衝突的談判遲遲沒有進展；美方主導的封鎖行動未取得突破。",
+      "time": "2026-12-20",
+      "title": "美國封鎖無進展，伊朗擴大對霍爾木茲海峽船隻襲擊",
+      "content": "結束衝突的談判遲遲沒有進展，美方主導的封鎖未見突破；伊朗擴大了對霍爾木茲海峽及波斯灣周邊船隻襲擊的範圍與強度。",
       "uri": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
     },
     {
-      "source": "Wikipedia",
+      "source": "Discovery Alert",
       "time": "2026-12-19",
-      "title": "2026年霍爾木茲 crisis 持續：美以對伊朗衝突未歇，海峽封鎖進入第293天",
-      "content": "2026年美國與以色列對伊朗動武後，伊朗伊斯蘭革命衛隊海軍在霍爾木茲海峽持續封鎖並襲擊船隻，美國、以色列、伊朗與航運公司均捲入其中；海峽通航中斷已近300天，成為全球能源供應最大風險點。",
-      "uri": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+      "title": "布蘭特結算90.01美元，週漲逾6%為兩個月最大週漲幅",
+      "content": "12月18日布蘭特原油結算90.01美元、WTI結算81.25美元，全週布蘭特漲逾6%，因霍爾木茲油輪遇襲升級，油價自低位反彈。",
+      "uri": "https://discoveryalert.com/news/oil-price-brent-90-tanker-attacks-december-2026/"
     },
     {
-      "source": "Investing.com",
+      "source": "CNBC",
       "time": "2026-12-19",
-      "title": "本週財報：Jabil大漲，美光、耐克、埃森哲失望",
-      "content": "本週財報季Jabil因指引強勁大漲，美光、耐克、埃森哲業績或指引令人失望，甲骨文自深度下跌中反彈；Darden Restaurants漲6%。存儲芯片股週五普遍回落，美光與閃迪跌超7%。",
-      "uri": "https://ca.investing.com/news/stock-market-news/weekly-earnings-results-jabil-surges-on-guidance-while-micron-nike-and-accenture-disappoint-93CH-5021591"
+      "title": "標普500全年仍漲6.7%，但12個月中有8個月下跌",
+      "content": "標普500指數年內累計仍升6.7%，但可能錄得12個月中有8個月下跌，反映2026年AI股帶動的震盪行情。",
+      "uri": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html"
     },
     {
-      "source": "Reuters",
-      "time": "2026-12-18",
-      "title": "分析：中國股市AI狂熱退燒，估值分歧浮現",
-      "content": "路透分析指中國股市的AI行情由亢奮轉向現實檢驗，AI推動的漲勢讓位於估值憂慮與盈利兌現壓力，投資者轉向華為供應鏈等具訂單能見度的半導體標的。",
-      "uri": "https://www.investing.com/news/stock-market-news/analysischina-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality-5094454"
-    },
-    {
-      "source": "Trading Economics",
-      "time": "2026-12-18",
-      "title": "恒指12月18日反彈0.61%至22,007點，結束三連跌",
-      "content": "香港恒生指數12月18日收報22,006.64點，較前一交易日升0.61%，結束連續三個交易日下跌；恒生科技指數同步回穩，但恒指仍處於19個月低位附近。",
-      "uri": "https://tradingeconomics.com/hong-kong/stock-market"
-    },
-    {
-      "source": "BBCN Times",
-      "time": "2026-12-16",
-      "title": "恒指12月16日跌0.77%至21,956.81，失守22,000",
-      "content": "恒生指數12月16日收報21,956.81點，跌169.55點或0.77%，收於22,000點下方，市場憂慮美聯儲利率路徑；恒生科技指數同日走弱。",
-      "uri": "https://www.bbntimes.com/companies/hong-kong-stock-exchange-today-hang-seng-falls-0-77-to-21-956-81-closing-below-22-000-on-fed-rate-fears"
-    },
-    {
-      "source": "財聯社",
+      "source": "Express Gazette",
       "time": "2026-12-20",
-      "title": "伊朗稱霍爾木茲海峽以東兩艘油輪發生爆炸，當日累計四艘油輪遇襲",
-      "content": "伊朗伊斯蘭革命衛隊海軍宣布，過去數小時內兩艘正進行原油船對船轉運的油輪在霍爾木茲海峽以東海域爆炸起火；加上這兩艘，當天清晨以來海峽附近發生爆炸的油輪總數已達四艘。",
-      "uri": "https://www.cls.cn/detail/2566880"
+      "title": "中國AI股熱潮停滯：科創50自6月高位回落近40%",
+      "content": "中國AI股升勢停滯，成本上升而回報偏薄，儘管國家支持持續，科創50指數自6月高位回落近40%，AI實驗室盈利僅佔很小比重。",
+      "uri": "https://www.express-gazette.com/business-markets/china-s-ai-stock-surge-stalls-as-costs-climb-and-returns-stay-thin-301410"
     },
     {
       "source": "財聯社",
-      "time": "2026-12-20",
-      "title": "也門胡塞武裝警告沙特吉達港及紅海沿岸港口將成打擊目標",
-      "content": "胡塞武裝19日晚稱沙特吉達港以及沙特在紅海沿岸所有港口都將成為打擊目標，警告港口人員及航運公司立即撤離；沙特主導的多國聯軍稱已打擊也門拉斯伊薩港及三艘船隻。",
-      "uri": "https://www.cls.cn/detail/2566888"
+      "time": "2026-12-21",
+      "title": "以國防部長：若90天內哈馬斯未解除武裝，以方將自行行動",
+      "content": "以色列國防部長利伯曼稱，若「和平委員會」在90天內未能解除哈馬斯武裝，以色列將動用一切可用手段自行採取行動。",
+      "uri": "https://www.cls.cn/detail/2567132"
     },
     {
       "source": "財聯社",
-      "time": "2026-12-20",
-      "title": "歐盟稱將加大投資加強黑海海上安全：3艘商船在黑海遭襲",
-      "content": "歐盟委員會主席馮德萊恩稱歐盟將額外調動7000萬歐元，加強羅馬尼亞與保加利亞沿海搜救能力並加快建立黑海海事安全中心；羅馬尼亞此前稱18日有3艘商船在該國黑海沿岸遭無人機襲擊。",
-      "uri": "https://www.cls.cn/detail/2566894"
+      "time": "2026-12-21",
+      "title": "OpenAI：發現一起內部模型的安全事件，暫停Eim1使用",
+      "content": "財聯社12月21日電，OpenAI在智能體安全事件後暫停Eim1使用。此前OpenAI貸款方已因其增長受質疑而要求縮短融資合同期限。",
+      "uri": "https://www.cls.cn/detail/2567148"
     },
     {
       "source": "財聯社",
-      "time": "2026-12-19",
-      "title": "美民主黨擬在新一屆國會優先推動AI監管立法",
-      "content": "美國參議院民主黨領袖舒默18日表示，為人工智能設置監管護欄將是民主黨在新一屆國會的「最高優先事項」，計劃在履職初期推動相關立法。",
-      "uri": "https://www.cls.cn/detail/2566850"
+      "time": "2026-12-21",
+      "title": "美股股指期貨小幅低開，納指期貨跌0.06%",
+      "content": "財聯社12月21日電，美股股指期貨小幅低開，其中納斯達克期貨跌0.06%，市場等待本週美國11月PCE數據。",
+      "uri": "https://www.cls.cn/detail/2567153"
     },
     {
       "source": "財聯社",
-      "time": "2026-12-19",
-      "title": "王毅發布中方支持世界人工智能合作組織發展務實舉措",
-      "content": "中共中央政治局委員、外交部長王毅在上海出席世界人工智能合作組織理事會全體會議，稱中方將協助成員國開展AI戰略與法規交流、支持部署訓練主權大模型並共建開源生態、提供融資援助，優先向成員國提供AI公共產品。",
-      "uri": "https://www.cls.cn/detail/2566869"
+      "time": "2026-12-21",
+      "title": "銅價承壓：美銅回流叠加美聯儲加息預期，國內冶煉廠擬聯合減產逾10%",
+      "content": "全球大宗商品超級周期預期降溫，國際銅價下行，國內銅精礦加工費自11月下旬抬升；主流銅冶煉企業提出聯合減產倡議，計劃在設計產能基礎上減產10%以上。",
+      "uri": "https://www.cls.cn/detail/2567158"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-21",
+      "title": "年內A股半導體併購交易規模突破千億元，科創板貢獻逾七成",
+      "content": "2026年A股半導體領域併購交易超180件、規模突破千億元，行業正從彈性定價轉向確定性定價，政策與產業需求共振。",
+      "uri": "https://www.cls.cn/detail/2567159"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-21",
+      "title": "科技投資邏輯演變，公募細算AI產業「經濟賬」",
+      "content": "全球科技資產定價邏輯轉變，市場從關注資本開支轉向訂單兌現、商業化與現金流質量，硬科技仍是機構布局方向但板塊分化明顯。",
+      "uri": "https://www.cls.cn/detail/2567143"
     }
   ]
 }
