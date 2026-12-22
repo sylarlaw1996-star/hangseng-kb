@@ -1,111 +1,146 @@
 {
-  "fetchedAt": "2026-12-22T07:30:00+08:00",
-  "total": 15,
+  "fetchedAt": "2026-12-23T07:30:00+08:00",
+  "total": 20,
   "items": [
     {
-      "source": "Admiral Markets",
-      "time": "2026-12-21",
-      "title": "布蘭特原油重上90美元，霍爾木茲航運風險推高油價",
-      "content": "12月21日布蘭特原油期貨報90.53美元、升0.6%，WTI報81.18美元。伊朗加大對霍爾木茲海峽周邊船隻襲擊，市場重新計入地緣風險溢價。",
-      "uri": "https://admiralmarkets.com/analytics/traders-blog/oil-price-brent-back-above-90"
+      "source": "CNBC",
+      "time": "2026-12-22",
+      "title": "美股三大指數收跌：標普500跌0.42%至7,318.07，納指跌1.08%",
+      "content": "12月22日美股收市，標普500跌0.42%至7,318.07，納指跌1.08%至24,745.98，道指微跌0.04%至49,781.23；半導體指數大跌4.57%，存儲與芯片股領跌。",
+      "uri": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
     },
     {
-      "source": "Bloomberg",
-      "time": "2026-12-21",
-      "title": "美參議院通過AI芯片出口管制法案，送交眾議院",
-      "content": "美國參議院以一致同意方式通過AI OVERWATCH、MATCH及芯片安全法案，限制中國獲取先進AI芯片及製造設備，並要求外國企業收緊對華設備銷售。",
-      "uri": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes"
+      "source": "Reuters",
+      "time": "2026-12-22",
+      "title": "美國眾議院一致通過全面對華芯片出口管制法案，送交特朗普簽署",
+      "content": "眾議院以罕見一致票數通過法案，禁止向中國等關注國家出口最先進AI芯片，並將限制延伸至荷蘭、日本相關設備企業；法案已送交白宮，被視為國會對特朗普對華政策的又一次公開否決。",
+      "uri": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
     },
     {
-      "source": "Investing.com",
-      "time": "2026-12-21",
-      "title": "亞洲股市靠AI樂觀情緒頂住新一輪芯片出口限制",
-      "content": "亞洲股市上升，AI樂觀情緒抵消美國新一輪芯片出口管制衝擊；內地股市表現分化，上證綜指升0.04%，滬深300跌0.15%。",
-      "uri": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-ai-optimism-offsets-fresh-us-chipexport-curbs-5097437"
+      "source": "The Guardian",
+      "time": "2026-12-22",
+      "title": "美眾院通過出口管制法案，阻止中國獲取先進AI芯片",
+      "content": "美國國會在數日內第二次否決特朗普政策，通過立法阻止中國取得構成AI產業關鍵的最先進芯片，並持續調查英偉達對華銷售安排。",
+      "uri": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
     },
     {
-      "source": "中新網",
-      "time": "2026-12-21",
-      "title": "12月LPR連續19個月不變：1年期3.0%、5年期以上3.5%",
-      "content": "人民銀行授權全國銀行間同業拆借中心公布，2026年12月21日貸款市場報價利率為1年期3.0%、5年期以上3.5%，均與上月持平，全年原地不動。",
-      "uri": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml"
+      "source": "DW",
+      "time": "2026-12-22",
+      "title": "中國稱將採「堅決措施」回應美AI芯片出口限制升級",
+      "content": "美國國會通過限制AI芯片對華出口的措施後，中方表示將採取堅決措施維護自身權益，並指美方泛化國家安全概念。",
+      "uri": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290"
+    },
+    {
+      "source": "Motley Fool",
+      "time": "2026-12-22",
+      "title": "英偉達跌4.6%、Marvell跌9%，芯片出口新規震動華爾街",
+      "content": "受對華AI芯片出口限制收緊及評級下調影響，英偉達收跌4.62%，Marvell重挫約9%，半導體板塊全面走弱，Anthropic亦因出口限制下跌。",
+      "uri": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-23",
+      "title": "標普將英偉達長期評級由AA下調至AA-，展望負面",
+      "content": "標普12月23日將英偉達長期信用評級從AA下調至AA-，展望由「觀察負面」調整為「負面」，此前一日英偉達股價因對華出口管制收跌4.6%。",
+      "uri": "https://www.cls.cn/detail/2569519"
+    },
+    {
+      "source": "Yonhap Infomax",
+      "time": "2026-12-22",
+      "title": "A股三大指數收跌，美收緊AI芯片出口打擊風險偏好",
+      "content": "12月22日中國主要股指下跌，投資者情緒受美國進一步收緊AI芯片出口管制拖累，科技板塊承壓。",
+      "uri": "https://en.infomaxai.com/news/articleView.html?idxno=154293"
     },
     {
       "source": "Trading Economics",
-      "time": "2026-12-21",
-      "title": "恒指收升0.97%至22,221點",
-      "content": "香港主要股指12月21日收報22,221點，較上一交易日上升0.97%，結束此前連日弱勢。",
+      "time": "2026-12-22",
+      "title": "恒指收升0.69%至22,368點，科技指數升0.74%",
+      "content": "12月22日香港恒生指數收報22,368點，升0.69%，恒生科技指數升0.74%；消費股走強，部分抵消芯片管制消息的壓力。",
       "uri": "https://tradingeconomics.com/hong-kong/stock-market"
     },
     {
-      "source": "Quartz",
-      "time": "2026-12-22",
-      "title": "標普500自10月紀錄高位回調近12%後反彈，低位累升5.9%",
-      "content": "標普500曾較10月初歷史高位回落近12%，隨後自12月低位反彈5.9%，市場對年末強勁收官預期升溫。",
-      "uri": "https://qz.com/how-the-sp-500-fell-nearly-12-from-its-oct-6-record-then-rallied"
-    },
-    {
-      "source": "財聯社",
-      "time": "2026-12-21",
-      "title": "OpenAI與Anthropic擬向企業出售未公開前沿AI模型訪問權限",
-      "content": "OpenAI與Anthropic正洽談付費開放尚未公開發布的前沿模型，部分交易涉九位數美元（1億美元以上）。OpenAI已推出Voyager計劃，向篩選企業開放內部模型。",
-      "uri": "https://www.cls.cn/detail/2568189"
-    },
-    {
-      "source": "財聯社",
-      "time": "2026-12-21",
-      "title": "發改委開民企座談會：加力穩就業、穩企業、穩市場、穩預期",
-      "content": "發改委主任鄭柵潔主持民營企業座談會，與魯花、鼎力機械、三環集團等5家企業交流，強調把擴大內需與就業優先戰略擺在突出位置。",
-      "uri": "https://www.cls.cn/detail/2568100"
-    },
-    {
-      "source": "財聯社",
-      "time": "2026-12-21",
-      "title": "中方堅決反對美方泛化國家安全，將採措施保護中企權益",
-      "content": "回應美國參議院通過芯片出口管制相關法案，中方表示堅決反對泛化國家安全概念，將採取必要措施維護中國企業正當權益。",
-      "uri": "https://www.cls.cn/detail/2567739"
-    },
-    {
-      "source": "財聯社",
-      "time": "2026-12-21",
-      "title": "年內A股半導體併購交易規模突破千億元，科創板貢獻逾七成",
-      "content": "2026年A股半導體領域併購交易超180件、規模突破千億元，行業從彈性定價轉向確定性定價，政策與產業需求共振。",
-      "uri": "https://www.cls.cn/detail/2567159"
-    },
-    {
       "source": "財聯社",
       "time": "2026-12-22",
-      "title": "隔夜全球要聞：美股收漲，美據報在伊拉克襲擊伊朗目標",
-      "content": "美股三大指數集體收漲；美媒引美官員稱美軍在伊拉克襲擊伊朗相關人員；伊朗稱防空部隊在霍爾木茲海峽西部擊落一架美軍MQ無人機；摩根士丹利稱標普500強勁上漲的道路已清晰。",
-      "uri": "https://www.cls.cn/detail/2568322"
+      "title": "國際油價急升：WTI漲4%報84.94美元，布蘭特漲3.83%報91.98美元",
+      "content": "12月22日國際油價快速走高，WTI原油期貨漲4.01%至84.941美元/桶，布蘭特原油期貨漲3.83%至91.980美元/桶，霍爾木茲襲擊升級推升風險溢價。",
+      "uri": "https://www.cls.cn/detail/2569413"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-23",
+      "title": "特朗普與以色列新任總理埃森科特首次面對面會談，聚焦伊朗",
+      "content": "12月22日特朗普與以色列新任總理埃森科特在海湖莊園首次面對面會談，議題圍繞伊朗、加沙及中東外交，以方尋求美方在2028年前維持每年38億美元軍援。",
+      "uri": "https://www.cls.cn/detail/2569578"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-23",
+      "title": "內塔尼亞胡稱離任前曾下令準備打擊伊朗，遭埃森科特否認",
+      "content": "以色列前總理內塔尼亞胡稱，他在12月9日（新政府上台前一天）下令軍方準備數日內對伊朗動武，但指令被埃森科特取消；埃森科特方面否認有關說法。",
+      "uri": "https://www.cls.cn/detail/2569580"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-23",
+      "title": "也門首都薩那再遭空襲",
+      "content": "12月23日凌晨也門首都薩那再遭空襲，當地傳出無人機飛行聲與連續爆炸聲，胡塞武裝與沙特衝突持續。",
+      "uri": "https://www.cls.cn/detail/2569577"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-23",
+      "title": "比特幣突破49,000美元，日內漲超8%",
+      "content": "12月23日比特幣突破49,000美元，日內漲幅超過8%，風險資產情緒回暖帶動加密貨幣走強。",
+      "uri": "https://www.cls.cn/detail/2569576"
     },
     {
       "source": "財聯社",
       "time": "2026-12-22",
-      "title": "美股三大指數集體收漲，熱門科技股多數上漲",
-      "content": "美股三大指數集體收漲，道指升0.45%，納指升0.52%，標普500指數升0.65%，熱門科技股多數上漲。",
-      "uri": "https://www.cls.cn/detail/2568311"
+      "title": "國家發改委：民企發起AI、集成電路等項目可按程序列為國家重大項目",
+      "content": "國家發改委表示，民營企業主動謀劃發起的人工智能、集成電路、具身智能等領域項目，都有可能按程序列為國家重大項目，政策持續加碼本土科技產業。",
+      "uri": "https://www.cls.cn/detail/2569429"
     },
     {
       "source": "財聯社",
-      "time": "2026-12-21",
-      "title": "六連漲後Anthropic股價跌超10%",
-      "content": "Anthropic股價跌超10%至139.56美元，此前六連漲並於當日納入納斯達克100指數。公司限制外部用戶使用未來版本Claude開展大模型預訓練研究，英偉達、馬斯克等公開質疑。",
-      "uri": "https://www.cls.cn/detail/2568226"
+      "time": "2026-12-22",
+      "title": "機構：2027年DRAM或轉供過於求，NAND合約價上半年起下行",
+      "content": "集邦諮詢下調2027年DRAM及NAND Flash需求預測，DRAM供不應求局面將於明年緩解，NAND合約價有望自2027年上半年起逐步下行，服務器出貨增速放緩。",
+      "uri": "https://www.cls.cn/detail/2568682"
     },
     {
       "source": "財聯社",
-      "time": "2026-12-21",
-      "title": "大米年內漲超90%，小摩警告厄爾尼諾風險或仍被低估",
-      "content": "年內大米價格飆升91%，棉花、大豆、食糖同步上漲。摩根大通警告厄爾尼諾衝擊有2—3個季度傳導滯後，預計農產品漲勢延續至2027上半年，全球玉米庫存或降至11年低位。",
-      "uri": "https://www.cls.cn/detail/2568091"
+      "time": "2026-12-23",
+      "title": "「星艦」首次在同一任務中實現助推器及飛船完整回收",
+      "content": "SpaceX星艦12月22日完成第16次試飛，飛船返回得州發射基地被發射塔機械臂捕獲，首次在同一任務中實現一級與二級完整回收。",
+      "uri": "https://www.cls.cn/detail/2569550"
     },
     {
       "source": "財聯社",
-      "time": "2026-12-21",
-      "title": "我國建立新藥首發價格形成機制，2027年1月起實施",
-      "content": "國家醫保局印發通知，除麻醉藥品和第一類精神藥品外，其餘新上市藥品實行市場調節價，由企業自主確定省級平台首發掛網價格，並配套企業自評制度，2027年1月1日起實施。",
-      "uri": "https://www.cls.cn/detail/2567974"
+      "time": "2026-12-23",
+      "title": "秘魯擬因厄爾尼諾現象宣布電力系統進入緊急狀態",
+      "content": "12月23日財聯社電，秘魯擬因厄爾尼諾現象宣布電力系統進入緊急狀態，極端天氣對南美供電及農礦生產的影響需持續關注。",
+      "uri": "https://www.cls.cn/detail/2569586"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-22",
+      "title": "香港證監會連發三份通函，聚焦客戶網絡安全",
+      "content": "12月21日香港證監會發出三份通函，分別聚焦網上交易系統防護、網絡安全事故報告及通知、客戶虛擬資產保障，直指近期增多的網絡安全事故。",
+      "uri": "https://www.cls.cn/detail/2568643"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-22",
+      "title": "Anthropic內部預測：AI自我改進或於2027年夏季實現",
+      "content": "據媒體引述Anthropic內部預測，能在無人干預下大幅提升自身能力的AI系統最早可能於明年夏天問世，將對訓練成本、算力需求及監管框架帶來新變量。",
+      "uri": "https://www.cls.cn/detail/2569017"
+    },
+    {
+      "source": "財聯社",
+      "time": "2026-12-22",
+      "title": "Strategy師警告AI交易三重風險，標普500或暴跌30%",
+      "content": "策略師Klement認為AI交易面臨三重風險，預測到2027年底標普500或跌30%、科技股跌幅可能達50%，回調或在未來九個月內啟動。",
+      "uri": "https://www.cls.cn/detail/2568546"
     }
   ]
 }
