@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T23:32:12.069Z",
-  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T23:31:50.467Z",
+  "date": "2027-01-01",
   "indices": [
     {
       "sym": "^GSPC",
@@ -9,13 +9,13 @@
       "region": "US",
       "cc": "USD",
       "market": "美股",
-      "price": 7331.44,
-      "changePct": -0.84,
-      "prevClose": 7393.39990234375,
-      "high": 7401.7,
-      "low": 7300.64,
+      "price": 7265.61,
+      "changePct": -0.9,
+      "prevClose": 7331.43994140625,
+      "high": 7322.6,
+      "low": 7217.92,
       "currency": "USD",
-      "ts": 1798666317
+      "ts": 1798752626
     },
     {
       "sym": "^IXIC",
@@ -24,13 +24,13 @@
       "region": "US",
       "cc": "USD",
       "market": "美股",
-      "price": 24729.818,
-      "changePct": -0.83,
-      "prevClose": 24936.330078125,
-      "high": 24999.65,
-      "low": 24565.922,
+      "price": 24493.168,
+      "changePct": -0.96,
+      "prevClose": 24729.8203125,
+      "high": 24704.324,
+      "low": 24283.197,
       "currency": "USD",
-      "ts": 1798668959
+      "ts": 1798755359
     },
     {
       "sym": "^DJI",
@@ -39,13 +39,13 @@
       "region": "US",
       "cc": "USD",
       "market": "美股",
-      "price": 49962.51,
-      "changePct": -0.98,
-      "prevClose": 50455.94140625,
-      "high": 50495.69,
-      "low": 49858.83,
+      "price": 49520.78,
+      "changePct": -0.88,
+      "prevClose": 49962.51171875,
+      "high": 49843.87,
+      "low": 49236.86,
       "currency": "USD",
-      "ts": 1798666340
+      "ts": 1798752641
     },
     {
       "sym": "^RUT",
@@ -54,13 +54,13 @@
       "region": "US",
       "cc": "USD",
       "market": "美股",
-      "price": 2645.1746,
-      "changePct": -1.53,
-      "prevClose": 2686.330078125,
-      "high": 2685.6543,
-      "low": 2634.9631,
+      "price": 2621.4421,
+      "changePct": -0.9,
+      "prevClose": 2645.179931640625,
+      "high": 2638.3472,
+      "low": 2600.326,
       "currency": "USD",
-      "ts": 1798666206
+      "ts": 1798752606
     },
     {
       "sym": "^HSI",
@@ -69,13 +69,13 @@
       "region": "HK",
       "cc": "HKD",
       "market": "港股",
-      "price": 22723.81,
-      "changePct": 1.01,
-      "prevClose": 22496.08984375,
-      "high": 22797.34,
-      "low": 22421.68,
+      "price": 22773.48,
+      "changePct": 0.22,
+      "prevClose": 22723.810546875,
+      "high": 22773.48,
+      "low": 22564.56,
       "currency": "HKD",
-      "ts": 1798618150
+      "ts": 1798690132
     },
     {
       "sym": "^HSCE",
@@ -84,13 +84,13 @@
       "region": "HK",
       "cc": "HKD",
       "market": "港股",
-      "price": 7732.12,
-      "changePct": 1.12,
-      "prevClose": 7646.5400390625,
-      "high": 7761.46,
-      "low": 7629.31,
+      "price": 7753.47,
+      "changePct": 0.28,
+      "prevClose": 7732.1201171875,
+      "high": 7753.47,
+      "low": 7671.84,
       "currency": "HKD",
-      "ts": 1798618150
+      "ts": 1798690132
     },
     {
       "sym": "HSTECH.HK",
@@ -99,13 +99,13 @@
       "region": "HK",
       "cc": "HKD",
       "market": "港股",
-      "price": 3525.4,
-      "changePct": 0.37,
-      "prevClose": 3512.56,
-      "high": 3565.11,
-      "low": 3492.35,
+      "price": 3528.55,
+      "changePct": 0.09,
+      "prevClose": 3525.4,
+      "high": 3528.98,
+      "low": 3488.22,
       "currency": null,
-      "ts": 1798618150
+      "ts": 1798690132
     },
     {
       "sym": "000001.SS",
@@ -114,13 +114,13 @@
       "region": "CN",
       "cc": "CNY",
       "market": "A股",
-      "price": 3583.569,
-      "changePct": 0.59,
-      "prevClose": 3562.501953125,
-      "high": 3591.587,
-      "low": 3552.049,
+      "price": 3610.972,
+      "changePct": 0.76,
+      "prevClose": 3583.569091796875,
+      "high": 3616.709,
+      "low": 3577.32,
       "currency": "CNY",
-      "ts": 1798614029
+      "ts": 1798700424
     },
     {
       "sym": "399001.SZ",
@@ -129,13 +129,13 @@
       "region": "CN",
       "cc": "CNY",
       "market": "A股",
-      "price": 10324.182,
-      "changePct": 0.06,
-      "prevClose": 10317.8095703125,
-      "high": 10399.413,
-      "low": 10220.182,
+      "price": 10497.769,
+      "changePct": 1.68,
+      "prevClose": 10324.1796875,
+      "high": 10517.384,
+      "low": 10301.854,
       "currency": "CNY",
-      "ts": 1798619350
+      "ts": 1798705789
     },
     {
       "sym": "399006.SZ",
@@ -144,13 +144,13 @@
       "region": "CN",
       "cc": "CNY",
       "market": "A股",
-      "price": 2195.336,
-      "changePct": -0.19,
-      "prevClose": 2199.484,
-      "high": 2217.322,
-      "low": 2172.837,
+      "price": 2227.2,
+      "changePct": 1.45,
+      "prevClose": 2195.336,
+      "high": 2233.711,
+      "low": 2186.641,
       "currency": "CNY",
-      "ts": 1798619365
+      "ts": 1798705744
     },
     {
       "sym": "^N225",
@@ -189,13 +189,13 @@
       "region": "AU",
       "cc": "AUD",
       "market": "亞太",
-      "price": 9019.1,
-      "changePct": -0.65,
-      "prevClose": 9078,
+      "price": 8994.5,
+      "changePct": -0.9,
+      "prevClose": 9075.7998046875,
       "high": 9075.8,
-      "low": 9019.1,
+      "low": 8969.2,
       "currency": "AUD",
-      "ts": 1798672304
+      "ts": 1798687035
     },
     {
       "sym": "^TWII",
@@ -204,13 +204,13 @@
       "region": "TW",
       "cc": "TWD",
       "market": "亞太",
-      "price": 39075.91,
-      "changePct": 0.78,
-      "prevClose": 38774.44140625,
-      "high": 39122.56,
-      "low": 38373.31,
+      "price": 38835.27,
+      "changePct": -0.62,
+      "prevClose": 39075.91015625,
+      "high": 39039.16,
+      "low": 38490.02,
       "currency": "TWD",
-      "ts": 1798608795
+      "ts": 1798695195
     },
     {
       "sym": "^BSESN",
@@ -219,13 +219,13 @@
       "region": "IN",
       "cc": "INR",
       "market": "亞太",
-      "price": 81642.69,
-      "changePct": -0.66,
-      "prevClose": 82181.9765625,
-      "high": 82940.27,
-      "low": 81465.57,
+      "price": 82115.24,
+      "changePct": 0.7,
+      "prevClose": 81546.421875,
+      "high": 82263.3,
+      "low": 81465.63,
       "currency": "INR",
-      "ts": 1798625547
+      "ts": 1798711942
     },
     {
       "sym": "^FTSE",
@@ -234,13 +234,13 @@
       "region": "GB",
       "cc": "GBP",
       "market": "歐洲",
-      "price": 10948.63,
-      "changePct": 0.03,
-      "prevClose": 10945.5,
-      "high": 10986.97,
-      "low": 10946.08,
+      "price": 10960.29,
+      "changePct": 0.11,
+      "prevClose": 10948.599609375,
+      "high": 10981.5,
+      "low": 10939.94,
       "currency": "GBP",
-      "ts": 1798648530
+      "ts": 1798734481
     },
     {
       "sym": "^GDAXI",
@@ -264,13 +264,13 @@
       "region": "FR",
       "cc": "EUR",
       "market": "歐洲",
-      "price": 8405.01,
-      "changePct": 0.11,
-      "prevClose": 8396.08984375,
-      "high": 8420.75,
-      "low": 8392.36,
+      "price": 8377.92,
+      "changePct": -0.32,
+      "prevClose": 8405.009765625,
+      "high": 8377.92,
+      "low": 8340.82,
       "currency": "EUR",
-      "ts": 1798650302
+      "ts": 1798736702
     },
     {
       "sym": "^STOXX50E",
@@ -279,13 +279,13 @@
       "region": "EU",
       "cc": "EUR",
       "market": "歐洲",
-      "price": 6311.32,
-      "changePct": 0.23,
-      "prevClose": 6296.8798828125,
+      "price": 6300.81,
+      "changePct": -0.17,
+      "prevClose": 6311.31982421875,
       "high": 0,
       "low": 0,
       "currency": "EUR",
-      "ts": 1798650000
+      "ts": 1798736400
     }
   ],
   "futures": [
@@ -294,145 +294,145 @@
       "name": "黃金期貨",
       "unit": "美元/盎司",
       "type": "commodity",
-      "price": 3534.5,
+      "price": 3588.9,
       "changePct": 0,
       "prevClose": null,
       "currency": "USD",
-      "ts": 1798671894
+      "ts": 1798754395
     },
     {
       "sym": "CL=F",
       "name": "WTI原油",
       "unit": "美元/桶",
       "type": "commodity",
-      "price": 77.42,
+      "price": 80.64,
       "changePct": 0,
       "prevClose": null,
       "currency": "USD",
-      "ts": 1798671860
+      "ts": 1798754398
     },
     {
       "sym": "BZ=F",
       "name": "布蘭特原油",
       "unit": "美元/桶",
       "type": "commodity",
-      "price": 85.46,
+      "price": 90.26,
       "changePct": 0,
       "prevClose": null,
       "currency": "USD",
-      "ts": 1798671646
+      "ts": 1798754390
     },
     {
       "sym": "SI=F",
       "name": "白銀期貨",
       "unit": "美元/盎司",
       "type": "commodity",
-      "price": 40.65,
+      "price": 42.54,
       "changePct": 0,
       "prevClose": null,
       "currency": "USD",
-      "ts": 1798671895
+      "ts": 1798754398
     },
     {
       "sym": "HG=F",
       "name": "銅期貨",
       "unit": "美元/磅",
       "type": "commodity",
-      "price": 5.509,
+      "price": 6.026,
       "changePct": 0,
       "prevClose": null,
       "currency": "USD",
-      "ts": 1798671893
+      "ts": 1798754399
     }
   ],
   "fx": [
     {
       "sym": "USDHKD=X",
       "pair": "美元/港元",
-      "price": 7.8414,
-      "changePct": 0.04,
-      "prevClose": 7.837910175323486,
-      "high": 7.8417,
-      "low": 7.8408,
+      "price": 7.8431,
+      "changePct": 0.05,
+      "prevClose": 7.838819980621338,
+      "high": 7.8431,
+      "low": 7.8428,
       "currency": "HKD",
-      "ts": 1798673530
+      "ts": 1798759897
     },
     {
       "sym": "USDCNY=X",
       "pair": "美元/人民幣",
-      "price": 6.6532,
-      "changePct": -0.78,
+      "price": 6.6654,
+      "changePct": -0.59,
       "prevClose": 6.7052001953125,
-      "high": 6.6718,
-      "low": 6.6519,
+      "high": 6.6654,
+      "low": 6.6654,
       "currency": "CNY",
-      "ts": 1798670686
+      "ts": 1798759136
     },
     {
       "sym": "USDCNH=X",
       "pair": "美元/離岸人民幣",
-      "price": 6.6591,
-      "changePct": -0.15,
-      "prevClose": 6.6691,
-      "high": 6.6598,
-      "low": 6.6585,
+      "price": 6.6668,
+      "changePct": 0.12,
+      "prevClose": 6.6585,
+      "high": 6.6762,
+      "low": 6.6566,
       "currency": "CNH",
-      "ts": 1798673531
+      "ts": 1798754396
     },
     {
       "sym": "EURUSD=X",
       "pair": "歐元/美元",
-      "price": 1.0601,
-      "changePct": -0.7,
-      "prevClose": 1.0675777196884155,
-      "high": 1.0602,
-      "low": 1.0599,
+      "price": 1.054,
+      "changePct": -0.84,
+      "prevClose": 1.062925100326538,
+      "high": 1.0612,
+      "low": 1.0537,
       "currency": "USD",
-      "ts": 1798673501
+      "ts": 1798756184
     },
     {
       "sym": "USDJPY=X",
       "pair": "美元/日圓",
-      "price": 162.392,
-      "changePct": -0.12,
-      "prevClose": 162.58299255371094,
-      "high": 162.412,
-      "low": 162.331,
+      "price": 162.75,
+      "changePct": 0.01,
+      "prevClose": 162.73599243164062,
+      "high": 162.989,
+      "low": 162.211,
       "currency": "JPY",
-      "ts": 1798673527
+      "ts": 1798754531
     },
     {
       "sym": "GBPUSD=X",
       "pair": "英鎊/美元",
-      "price": 1.2701,
-      "changePct": -0.6,
-      "prevClose": 1.277791976928711,
-      "high": 1.2707,
-      "low": 1.2699,
+      "price": 1.2677,
+      "changePct": -0.43,
+      "prevClose": 1.273236632347107,
+      "high": 1.2727,
+      "low": 1.2663,
       "currency": "USD",
-      "ts": 1798673501
+      "ts": 1798756184
     },
     {
       "sym": "AUDUSD=X",
       "pair": "澳元/美元",
-      "price": 0.6473,
-      "changePct": -0.64,
-      "prevClose": 0.6514700651168823,
-      "high": 0.6476,
-      "low": 0.6472,
+      "price": 0.6478,
+      "changePct": -0.27,
+      "prevClose": 0.6495299339294434,
+      "high": 0.6478,
+      "low": 0.6478,
       "currency": "USD",
-      "ts": 1798673501
+      "ts": 1798759905
     },
     {
       "sym": "DX-Y.NYB",
       "pair": "美元指數",
-      "price": 106.981,
-      "changePct": 0.16,
-      "prevClose": 106.80999755859375,
-      "high": 107.02,
-      "low": 106.697,
+      "price": 107.447,
+      "changePct": 0.42,
+      "prevClose": 107,
+      "high": 107.506,
+      "low": 106.71,
       "currency": "USD",
-      "ts": 1798671896
+      "ts": 1798758003
     }
   ]
 }
