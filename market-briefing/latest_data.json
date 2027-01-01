@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T23:31:50.467Z",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T23:30:53.746Z",
+  "date": "2027-01-02",
   "indices": [
     {
       "sym": "^GSPC",
@@ -190,8 +190,8 @@
       "cc": "AUD",
       "market": "亞太",
       "price": 8994.5,
-      "changePct": -0.9,
-      "prevClose": 9075.7998046875,
+      "changePct": 0,
+      "prevClose": 8994.5,
       "high": 9075.8,
       "low": 8969.2,
       "currency": "AUD",
@@ -219,13 +219,13 @@
       "region": "IN",
       "cc": "INR",
       "market": "亞太",
-      "price": 82115.24,
-      "changePct": 0.7,
-      "prevClose": 81546.421875,
-      "high": 82263.3,
-      "low": 81465.63,
+      "price": 82228.83,
+      "changePct": -0.02,
+      "prevClose": 82249.1875,
+      "high": 82373.7,
+      "low": 81782.66,
       "currency": "INR",
-      "ts": 1798711942
+      "ts": 1798798340
     },
     {
       "sym": "^FTSE",
@@ -350,78 +350,78 @@
       "sym": "USDHKD=X",
       "pair": "美元/港元",
       "price": 7.8431,
-      "changePct": 0.05,
-      "prevClose": 7.838819980621338,
+      "changePct": 0.02,
+      "prevClose": 7.841730117797852,
       "high": 7.8431,
       "low": 7.8428,
       "currency": "HKD",
-      "ts": 1798759897
+      "ts": 1798846225
     },
     {
       "sym": "USDCNY=X",
       "pair": "美元/人民幣",
-      "price": 6.6654,
-      "changePct": -0.59,
+      "price": 6.6543,
+      "changePct": -0.76,
       "prevClose": 6.7052001953125,
       "high": 6.6654,
-      "low": 6.6654,
+      "low": 6.6543,
       "currency": "CNY",
-      "ts": 1798759136
+      "ts": 1798846129
     },
     {
       "sym": "USDCNH=X",
       "pair": "美元/離岸人民幣",
-      "price": 6.6668,
-      "changePct": 0.12,
-      "prevClose": 6.6585,
-      "high": 6.6762,
-      "low": 6.6566,
+      "price": 6.667,
+      "changePct": 0,
+      "prevClose": 6.6668,
+      "high": 6.667,
+      "low": 6.667,
       "currency": "CNH",
-      "ts": 1798754396
+      "ts": 1798775123
     },
     {
       "sym": "EURUSD=X",
       "pair": "歐元/美元",
-      "price": 1.054,
-      "changePct": -0.84,
-      "prevClose": 1.062925100326538,
-      "high": 1.0612,
-      "low": 1.0537,
+      "price": 1.0544,
+      "changePct": -0.5,
+      "prevClose": 1.059714913368225,
+      "high": 1.0552,
+      "low": 1.0544,
       "currency": "USD",
-      "ts": 1798756184
+      "ts": 1798842583
     },
     {
       "sym": "USDJPY=X",
       "pair": "美元/日圓",
-      "price": 162.75,
-      "changePct": 0.01,
-      "prevClose": 162.73599243164062,
-      "high": 162.989,
-      "low": 162.211,
+      "price": 162.55,
+      "changePct": 0.08,
+      "prevClose": 162.427001953125,
+      "high": 162.864,
+      "low": 162.55,
       "currency": "JPY",
-      "ts": 1798754531
+      "ts": 1798840741
     },
     {
       "sym": "GBPUSD=X",
       "pair": "英鎊/美元",
       "price": 1.2677,
-      "changePct": -0.43,
-      "prevClose": 1.273236632347107,
-      "high": 1.2727,
-      "low": 1.2663,
+      "changePct": -0.19,
+      "prevClose": 1.2700831890106201,
+      "high": 1.2677,
+      "low": 1.2667,
       "currency": "USD",
-      "ts": 1798756184
+      "ts": 1798842583
     },
     {
       "sym": "AUDUSD=X",
       "pair": "澳元/美元",
       "price": 0.6478,
-      "changePct": -0.27,
-      "prevClose": 0.6495299339294434,
+      "changePct": 0.1,
+      "prevClose": 0.6471403241157532,
       "high": 0.6478,
-      "low": 0.6478,
+      "low": 0.6472,
       "currency": "USD",
-      "ts": 1798759905
+      "ts": 1798846184
     },
     {
       "sym": "DX-Y.NYB",
